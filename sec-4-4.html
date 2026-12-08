@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: custom                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Lecture Notes 18: Concavity and Curve Sketching (§4.4)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-roman; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-4 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-5 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-6 { system: extends upper-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-7 { system: extends decimal; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-8 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Math 151: Calculus I">
+<meta property="og:title" content="Math 151: Calculus I">
+<meta property="book:title" content="Math 151: Calculus I">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.5';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="math151.html"><span class="title">Math 151: Calculus I</span></a></div>
+<p class="byline">Laurent Vera</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="lecture-4-4.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="lecture-4-4.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ws-4-4.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{cancel}\newcommand{\DInt}[2]{\displaystyle{\int_{#1}^{#2}}}
+\newcommand{\Int}{\displaystyle{\int}}
+\newcommand{\Sum}{\displaystyle{\sum}}
+\newcommand{\DSum}[2]{\displaystyle{\sum_{#1}^{#2}}}
+\newcommand{\ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\arcsec}{\operatorname{arcsec}}
+\newcommand{\arccsc}{\operatorname{arccsc}}
+\newcommand{\arccot}{\operatorname{arccot}}
+\newcommand{\blank}[1]{#1}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Title Page</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="welcome.html" class="internal"><span class="title">Welcome</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-2-1.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction to Calculus and Limits (§2.1)</span></a></div>
+<ul id="ptx-toc-group-lecture-2-1" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-2-1.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-2-1.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-1-2-6.html" class="internal"><span class="codenumber">2</span> <span class="title">Review of Selected Precalculus Topics (§1.2–1.6)</span></a></div>
+<ul id="ptx-toc-group-lecture-1-2-6" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-1-2-6.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-1-2-6.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-2-2.html" class="internal"><span class="codenumber">3</span> <span class="title">Limit of a Function and Limit Laws (§2.2)</span></a></div>
+<ul id="ptx-toc-group-lecture-2-2" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-2-2.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-2-2.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-2-4.html" class="internal"><span class="codenumber">4</span> <span class="title">One-Sided Limits (§2.4)</span></a></div>
+<ul id="ptx-toc-group-lecture-2-4" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-2-4.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-2-4.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-2-5.html" class="internal"><span class="codenumber">5</span> <span class="title">Continuity (§2.5)</span></a></div>
+<ul id="ptx-toc-group-lecture-2-5" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-2-5.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-2-5.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-2-6.html" class="internal"><span class="codenumber">6</span> <span class="title">Limits Involving Infinity (§2.6)</span></a></div>
+<ul id="ptx-toc-group-lecture-2-6" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-2-6.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-2-6.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-1-2.html" class="internal"><span class="codenumber">7</span> <span class="title">Derivatives and Tangent Lines (§3.1–3.2)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-1-2" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-1-2.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-1-2.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-3-5.html" class="internal"><span class="codenumber">8</span> <span class="title">Differentiation Rules (§3.3, 3.5)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-3-5" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-3-5.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-3-5.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="exam-1.html" class="internal"><span class="codenumber">9</span> <span class="title">Midterm Exam 1</span></a></div>
+<ul id="ptx-toc-group-exam-1" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="exam-1-guide.html" class="internal"><span class="title">Study Guide</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="exam-1-practice.html" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="exam-1-previous.html" class="internal"><span class="title">Previous Exams</span></a></div>
+<ul id="ptx-toc-group-exam-1-previous" class="structural toc-item-list">
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-1-previous.html#exam-1-sp26" class="internal"><span class="title">Spring 2026</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-1-previous.html#exam-1-sp25" class="internal"><span class="title">Spring 2025</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-1-previous.html#exam-1-sp24" class="internal"><span class="title">Spring 2024</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-4.html" class="internal"><span class="codenumber">10</span> <span class="title">Rates of Change (§3.4)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-4" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-4.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-4.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-6-7.html" class="internal"><span class="codenumber">11</span> <span class="title">Chain Rule and Implicit Differentiation (§3.6–3.7)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-6-7" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-6-7.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-6-7.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-8-9.html" class="internal"><span class="codenumber">12</span> <span class="title">Derivatives of Inverse Functions (§3.8–3.9)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-8-9" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-8-9.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-8-9.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-10.html" class="internal"><span class="codenumber">13</span> <span class="title">Related Rates (§3.10)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-10" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-10.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-10.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-3-11.html" class="internal"><span class="codenumber">14</span> <span class="title">Linearization and Differentials (§3.11)</span></a></div>
+<ul id="ptx-toc-group-lecture-3-11" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-3-11.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-3-11.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="exam-2.html" class="internal"><span class="codenumber">15</span> <span class="title">Midterm Exam 2</span></a></div>
+<ul id="ptx-toc-group-exam-2" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="exam-2-guide.html" class="internal"><span class="title">Study Guide</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="exam-2-practice.html" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="exam-2-previous.html" class="internal"><span class="title">Previous Exams</span></a></div>
+<ul id="ptx-toc-group-exam-2-previous" class="structural toc-item-list">
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-2-previous.html#exam-2-sp26" class="internal"><span class="title">Spring 2026</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-2-previous.html#exam-2-sp25" class="internal"><span class="title">Spring 2025</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-2-previous.html#exam-2-sp24" class="internal"><span class="title">Spring 2024</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-4-1.html" class="internal"><span class="codenumber">16</span> <span class="title">Extreme Values (§4.1)</span></a></div>
+<ul id="ptx-toc-group-lecture-4-1" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-4-1.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-1.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-4-2-3.html" class="internal"><span class="codenumber">17</span> <span class="title">Mean Value Theorem and First Derivative Test (§4.2–4.3)</span></a></div>
+<ul id="ptx-toc-group-lecture-4-2-3" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-4-2-3.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-2-3.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="lecture-4-4.html" class="internal"><span class="codenumber">18</span> <span class="title">Concavity and Curve Sketching (§4.4)</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-lecture-4-4">
+<li class="toc-item toc-section active"><div class="toc-title-box"><a href="sec-4-4.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-4.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-4-5.html" class="internal"><span class="codenumber">19</span> <span class="title">L’Hôpital’s Rule (§4.5)</span></a></div>
+<ul id="ptx-toc-group-lecture-4-5" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-4-5.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-5.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-4-6.html" class="internal"><span class="codenumber">20</span> <span class="title">Optimization (§4.6)</span></a></div>
+<ul id="ptx-toc-group-lecture-4-6" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-4-6.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-6.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-4-8.html" class="internal"><span class="codenumber">21</span> <span class="title">Antiderivatives (§4.8)</span></a></div>
+<ul id="ptx-toc-group-lecture-4-8" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-4-8.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-4-8.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-5-1-2.html" class="internal"><span class="codenumber">22</span> <span class="title">Area Approximations and Sigma Notation (§5.1–5.2)</span></a></div>
+<ul id="ptx-toc-group-lecture-5-1-2" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-5-1-2.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-5-1-2.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="exam-3.html" class="internal"><span class="codenumber">23</span> <span class="title">Midterm Exam 3</span></a></div>
+<ul id="ptx-toc-group-exam-3" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="exam-3-guide.html" class="internal"><span class="title">Study Guide</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="exam-3-practice.html" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="exam-3-previous.html" class="internal"><span class="title">Previous Exams</span></a></div>
+<ul id="ptx-toc-group-exam-3-previous" class="structural toc-item-list">
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-3-previous.html#exam-3-sp26" class="internal"><span class="title">Spring 2026</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-3-previous.html#exam-3-sp25" class="internal"><span class="title">Spring 2025</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="exam-3-previous.html#exam-3-sp24" class="internal"><span class="title">Spring 2024</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-5-3.html" class="internal"><span class="codenumber">24</span> <span class="title">The Definite Integral (§5.3)</span></a></div>
+<ul id="ptx-toc-group-lecture-5-3" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-5-3.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-5-3.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-5-4.html" class="internal"><span class="codenumber">25</span> <span class="title">Fundamental Theorem of Calculus (§5.4)</span></a></div>
+<ul id="ptx-toc-group-lecture-5-4" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-5-4.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-5-4.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-5-5-6.html" class="internal"><span class="codenumber">26</span> <span class="title">Substitution Method (§5.5–5.6)</span></a></div>
+<ul id="ptx-toc-group-lecture-5-5-6" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-5-5-6.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-5-5-6.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="lecture-5-6.html" class="internal"><span class="codenumber">27</span> <span class="title">Area Between Curves (§5.6)</span></a></div>
+<ul id="ptx-toc-group-lecture-5-6" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-5-6.html" class="internal"><span class="title">Lecture Notes</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-5-6.html" class="internal"><span class="title">Worksheet</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Appendices</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-trig.html" class="internal"><span class="codenumber">A.</span> <span class="title">Trigonometry Cheat Sheet</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-algebra.html" class="internal"><span class="codenumber">B.</span> <span class="title">Algebra and Trigonometry Formula Sheet</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-limits.html" class="internal"><span class="codenumber">C.</span> <span class="title">Limits Formula Sheet</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-derivatives.html" class="internal"><span class="codenumber">D.</span> <span class="title">Derivatives Formula Sheet</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-antiderivatives.html" class="internal"><span class="codenumber">E.</span> <span class="title">Antiderivatives Formula Sheet</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-7.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-4-4">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Lecture Notes 18: Concavity and Curve Sketching (§4.4)</span>
+</h1>
+<article class="objectives goal-like" id="obj-4-4"><h2 class="heading"><span class="type">Objectives</span></h2>
+<ul class="disc" id="obj-4-4-1">
+<li id="obj-4-4-1-1">
+<div class="para" id="obj-4-4-1-1-1">Finding intervals of concavity and inflection points of functions<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#obj-4-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#obj-4-4-1-1" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+<li id="obj-4-4-1-2">
+<div class="para" id="obj-4-4-1-2-1">Classifying critical points of a function using the Second Derivative Test<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#obj-4-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#obj-4-4-1-2" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+<li id="obj-4-4-1-3">
+<div class="para" id="obj-4-4-1-3-1">Sketching curves of functions using information from their first and second derivatives<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#obj-4-4-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#obj-4-4-1-3" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Objectives"><a tabindex="-1" href="#obj-4-4" title="Copy heading and permalink for Objectives" aria-label="Copy heading and permalink for Objectives">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def-4-4-concavity"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Concave up, concave down.</span>
+</h2>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1.5%;margin-right:1.5%;grid-template-columns:48.4536082474227% 48.4536082474227%;column-gap:3%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/fig-4-4-concave-up.svg" role="img" class="contained" alt="A parabola-like curve y = f(x) opening upward."></div>
+<div class="para" id="def-4-4-concavity-2-1-1-2">
+<span class="process-math">\(f\)</span> is <em class="alert">CONCAVE UP</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-1-3">
+<span class="process-math">\(f'\)</span> is increasing<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-1-4">
+<span class="process-math">\(f''&gt;0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-1-5">Graph above tangent lines<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-1-6">“Bends up”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/fig-4-4-concave-down.svg" role="img" class="contained" alt="A curve y = f(x) bending downward: rising steeply, flattening at the top and falling slowly."></div>
+<div class="para" id="def-4-4-concavity-2-1-2-2">
+<span class="process-math">\(f\)</span> is <em class="alert">CONCAVE DOWN</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-2-3">
+<span class="process-math">\(f'\)</span> is decreasing<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-2-4">
+<span class="process-math">\(f''&lt;0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-2-5">Graph below tangent lines<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-4-4-concavity-2-1-2-6">“Bends down”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-concavity-2-1-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 18.1: Concave up, concave down"><a tabindex="-1" href="#def-4-4-concavity" title="Copy heading and permalink for Definition 18.1: Concave up, concave down" aria-label="Copy heading and permalink for Definition 18.1: Concave up, concave down">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def-4-4-inflection"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Inflection point.</span>
+</h2>
+<div class="para logical" id="def-4-4-inflection-2-1">
+<div class="para">An <em class="emphasis">inflection point</em> is a point <span class="process-math">\((c,f(c))\)</span> on the graph where:</div>
+<ul class="disc" id="def-4-4-inflection-2-1-3">
+<li id="def-4-4-inflection-2-1-3-1">
+<div class="para" id="def-4-4-inflection-2-1-3-1-1">
+<span class="process-math">\(f\)</span> has a tangent line<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-inflection-2-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-4-4-inflection-2-1-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-4-4-inflection-2-1-3-2">
+<div class="para" id="def-4-4-inflection-2-1-3-2-1">the concavity changes (i.e. <span class="process-math">\(f''\)</span> changes sign)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-inflection-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-4-4-inflection-2-1-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-4-4-inflection-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:47.3684210526316% 47.3684210526316%;column-gap:5%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-inflection-1.svg" role="img" class="contained" alt="An increasing curve, concave down on the left and concave up on the right, with the inflection point marked where the concavity changes."></div></div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-inflection-2.svg" role="img" class="contained" alt="A curve that is concave up (a valley) on the left and concave down (a hump) on the right, with the inflection point marked where the concavity changes."></div></div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 18.2: Inflection point"><a tabindex="-1" href="#def-4-4-inflection" title="Copy heading and permalink for Definition 18.2: Inflection point" aria-label="Copy heading and permalink for Definition 18.2: Inflection point">🔗</a></div>
+</article>
+<article class="theorem theorem-like" id="thm-4-4-sdt"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Second Derivative Test (SDT).</span>
+</h2>
+<div class="para" id="thm-4-4-sdt-2-1">We can use the second derivative to classify critical points <span class="process-math">\(c\)</span> where <span class="process-math">\(f'(c)=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2%;margin-right:2%;grid-template-columns:64.5833333333333% 31.25%;column-gap:4%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical" id="thm-4-4-sdt-2-2-1">
+<ul class="disc" id="thm-4-4-sdt-2-2-1-1">
+<li id="thm-4-4-sdt-2-2-1-1-1">
+<div class="para" id="thm-4-4-sdt-2-2-1-1-1-1">If <span class="process-math">\(f''(c)&gt;0\text{,}\)</span> <span class="process-math">\(f\)</span> has a <em class="alert">local min.</em> at <span class="process-math">\(x=c\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-4-4-sdt-2-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-sdt-min.svg" role="img" class="contained" alt="A curve opening upward with its lowest point (c, f(c)) marked."></div></div>
+</div>
+</div> 
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2%;margin-right:2%;grid-template-columns:64.5833333333333% 31.25%;column-gap:4%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical" id="thm-4-4-sdt-2-3-1">
+<ul class="disc" id="thm-4-4-sdt-2-3-1-1">
+<li id="thm-4-4-sdt-2-3-1-1-1">
+<div class="para" id="thm-4-4-sdt-2-3-1-1-1-1">If <span class="process-math">\(f''(c)&lt;0\text{,}\)</span> <span class="process-math">\(f\)</span> has a <em class="alert">local max.</em> at <span class="process-math">\(x=c\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-4-4-sdt-2-3-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-sdt-max.svg" role="img" class="contained" alt="A curve opening downward with its highest point (c, f(c)) marked."></div></div>
+</div>
+</div> 
+<div class="para logical" id="thm-4-4-sdt-2-4">
+<ul class="disc" id="thm-4-4-sdt-2-4-1">
+<li id="thm-4-4-sdt-2-4-1-1">
+<div class="para" id="thm-4-4-sdt-2-4-1-1-1">If <span class="process-math">\(f''(c)=0\text{:}\)</span> SDT inconclusive, use FDT.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-4-4-sdt-2-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-4-4-sdt-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 18.3: Second Derivative Test (SDT)"><a tabindex="-1" href="#thm-4-4-sdt" title="Copy heading and permalink for Theorem 18.3: Second Derivative Test (SDT)" aria-label="Copy heading and permalink for Theorem 18.3: Second Derivative Test (SDT)">🔗</a></div>
+</article>
+<article class="warning remark-like" id="warn-4-4-sdt-zero"><h2 class="heading">
+<span class="type">Warning</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">When <span class="process-math">\(f''(c)=0\)</span>.</span>
+</h2>
+<div class="para" id="warn-4-4-sdt-zero-2">
+<span class="process-math">\(f''(c)=0\)</span> does not mean there is no local extremum at <span class="process-math">\(x=c\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#warn-4-4-sdt-zero-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Warning 18.4: When f''(c)=0"><a tabindex="-1" href="#warn-4-4-sdt-zero" title="Copy heading and permalink for Warning 18.4: When f''(c)=0" aria-label="Copy heading and permalink for Warning 18.4: When f''(c)=0">🔗</a></div>
+</article>
+<article class="example example-like" id="ex-4-4-1"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="ex-4-4-1-1-1">
+<div class="para">Suppose that the derivatives of <span class="process-math">\(f\)</span> are</div>
+<div class="displaymath process-math" id="ex-4-4-1-1-1-2">
+\begin{equation*}
+f'(x)=\frac{(x-2)^5}{x-10} \qquad f''(x)=\frac{4(x-2)^4(x-12)}{(x-10)^2}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ex-4-4-1-1-2">Find the intervals where <span class="process-math">\(f\)</span> is increasing, decreasing, concave up, concave down and the <span class="process-math">\(x\)</span>-coordinates of any extrema and inflection points of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ex-4-4-1-1-3">(Can assume <span class="process-math">\(f\)</span> and <span class="process-math">\(f'\)</span> have the same domain.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-4-4-1-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-4-4-1-2-1">Sign charts for <span class="process-math">\(f'(x)\)</span> and <span class="process-math">\(f''(x)\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:48.9795918367347% 48.9795918367347%;column-gap:2%;">
+<div class="sbspanel sbspanel--bottom bottom" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-ex1-fprime.svg" role="img" class="contained" alt="Sign chart of f’ with x = 2 and x = 10 marked: plus, 0, minus, DNE, plus; the shape of f above it rises, falls, then rises."></div></div>
+<div class="sbspanel sbspanel--bottom bottom" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-ex1-fsecond.svg" role="img" class="contained" alt="Sign chart of f’’ with x = 2, 10 and 12 marked: minus, 0, minus, DNE, minus, 0, plus; above it, f is concave down on the first three intervals and concave up on the last."></div></div>
+</div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:48.9795918367347% 48.9795918367347%;column-gap:2%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex-4-4-1-2-3-1">
+<div class="displaymath process-math" id="ex-4-4-1-2-3-1-1">
+\begin{align*}
+\amp \text{Increasing: } (-\infty,2],\ (10,\infty)\\
+\amp \text{Decreasing: } [2,10)\\
+\amp \text{Local max. at: } x=2\\
+\amp \text{Local min. at: none}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex-4-4-1-2-3-2">
+<div class="displaymath process-math" id="ex-4-4-1-2-3-2-1">
+\begin{align*}
+\amp \text{Concave up: } [12,\infty)\\
+\amp \text{Concave down: } (-\infty,10),\ (10,12]\\
+\amp \text{Inflection at: } x=12
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-1-2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 18.5.1"><a tabindex="-1" href="#ex-4-4-1-2" title="Copy heading and permalink for Solution 18.5.1" aria-label="Copy heading and permalink for Solution 18.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18.5"><a tabindex="-1" href="#ex-4-4-1" title="Copy heading and permalink for Example 18.5" aria-label="Copy heading and permalink for Example 18.5">🔗</a></div>
+</article>
+<article class="example example-like" id="ex-4-4-2"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="ex-4-4-2-1-1">Find and classify the critical points of <span class="process-math">\(f(x)=xe^{2x}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-4-4-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-4-4-2-2-1">
+<div class="displaymath process-math" id="ex-4-4-2-2-1-1">
+\begin{equation*}
+f'(x)=e^{2x}+xe^{2x}\cdot 2=e^{2x}(2x+1) \ \Rightarrow\ x=-\tfrac{1}{2} \text{ critical point.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:71.4285714285714% 26.530612244898%;column-gap:2%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical" id="ex-4-4-2-2-2-1">
+<div class="para">SDT:</div>
+<div class="displaymath process-math" id="ex-4-4-2-2-2-1-1">
+\begin{align*}
+f''(x) \amp = e^{2x}\cdot 2(2x+1)+e^{2x}\cdot 2\\
+\amp = 2e^{2x}(2x+2).\\
+f''\left(-\tfrac{1}{2}\right) \amp = 2e^{-1}(-1+2)=2e^{-1}&gt;0.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-ex2.svg" role="img" class="contained" alt="Sketch of y = x e^(2x): a curve with a low point at x = -1/2, just left of the y-axis, rising steeply to the right."></div></div>
+</div>
+</div>
+<div class="para" id="ex-4-4-2-2-3">So <span class="process-math">\(\boxed{f \text{ has a local min. at } x=-\tfrac{1}{2}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 18.6.1"><a tabindex="-1" href="#ex-4-4-2-2" title="Copy heading and permalink for Solution 18.6.1" aria-label="Copy heading and permalink for Solution 18.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18.6"><a tabindex="-1" href="#ex-4-4-2" title="Copy heading and permalink for Example 18.6" aria-label="Copy heading and permalink for Example 18.6">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="asm-4-4-shapes"><h2 class="heading"><span class="title">Basic shapes of graphs.</span></h2>
+<div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="generated/latex-image/fig-4-4-shapes.svg" role="img" class="contained" alt="A 3 by 3 table. Columns: f’ &gt; 0 (f increasing) and f’ &lt; 0 (f decreasing); rows: f’’ &gt; 0 (f concave up) and f’’ &lt; 0 (f concave down). Increasing and concave up: a curve rising more and more steeply. Decreasing and concave up: a curve falling and levelling off. Increasing and concave down: a curve rising and levelling off. Decreasing and concave down: a curve falling more and more steeply."></div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Basic shapes of graphs"><a tabindex="-1" href="#asm-4-4-shapes" title="Copy heading and permalink for Assemblage: Basic shapes of graphs" aria-label="Copy heading and permalink for Assemblage: Basic shapes of graphs">🔗</a></div>
+</article>
+<div class="para" id="sec-4-4-11">To sketch the graph of a function <span class="process-math">\(f\text{,}\)</span> combine these shapes according to the intervals where <span class="process-math">\(f'\)</span> and <span class="process-math">\(f''\)</span> are positive/negative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-4-4-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="ex-4-4-3"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="ex-4-4-3-1-1">Sketch the graph of <span class="process-math">\(f(x)=-\dfrac{x^3}{6}+x^2-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-4-4-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-4-4-3-2-1">End behavior: <span class="process-math">\(\lim\limits_{x\to\infty} f(x)=-\infty\)</span> and <span class="process-math">\(\lim\limits_{x\to-\infty} f(x)=\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:48.9795918367347% 48.9795918367347%;column-gap:2%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex-4-4-3-2-2-1">
+<div class="displaymath process-math" id="ex-4-4-3-2-2-1-1">
+\begin{equation*}
+f'(x)=-\frac{x^2}{2}+2x=-\frac{x}{2}(x-4)
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex-4-4-3-2-2-2">
+<div class="displaymath process-math" id="ex-4-4-3-2-2-2-1">
+\begin{equation*}
+f''(x)=-x+2
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:48.9795918367347% 48.9795918367347%;column-gap:2%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-ex3-fprime.svg" role="img" class="contained" alt="Sign of f’ on a number line with x = 0 and x = 4 marked: minus, 0, plus, 0, minus."></div></div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/latex-image/fig-4-4-ex3-fsecond.svg" role="img" class="contained" alt="Sign of f’’ on a number line with x = 2 marked: plus, 0, minus."></div></div>
+</div>
+</div>
+<div class="para" id="ex-4-4-3-2-4">
+<em class="emphasis">Shape:</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l0 t0 lines">Interval</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((-\infty,0)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((0,2)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((2,4)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((4,\infty)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines">Shape</td>
+<td class="c m b0 r0 l0 t0 lines">dec.<br>cc. up</td>
+<td class="c m b0 r0 l0 t0 lines">inc.<br>cc up</td>
+<td class="c m b0 r0 l0 t0 lines">inc.<br>cc. down</td>
+<td class="c m b0 r0 l0 t0 lines">dec.<br>cc. down</td>
+</tr>
+</table></div>
+<div class="image-box" style="width: 55%; margin-left: 22.5%; margin-right: 22.5%;"><img src="generated/latex-image/fig-4-4-ex3-graph.svg" role="img" class="contained" alt="Graph of y = f(x) on a grid for x from -7 to 7: coming down from the top left to a local min at (0, -1), rising through an inflection point at (2, 5/3) to a local max at (4, 13/3), then falling steeply."></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 18.7.1"><a tabindex="-1" href="#ex-4-4-3-2" title="Copy heading and permalink for Solution 18.7.1" aria-label="Copy heading and permalink for Solution 18.7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18.7"><a tabindex="-1" href="#ex-4-4-3" title="Copy heading and permalink for Example 18.7" aria-label="Copy heading and permalink for Example 18.7">🔗</a></div>
+</article>
+<article class="example example-like" id="ex-4-4-4"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="ex-4-4-4-1-1">
+<div class="para">Sketch the graph of a function with the following features. Label extrema, inflection points and asymptotes.</div>
+<ul class="disc" id="ex-4-4-4-1-1-1">
+<li id="ex-4-4-4-1-1-1-1">
+<div class="para" id="ex-4-4-4-1-1-1-1-1">
+<span class="process-math">\(f(-3)=4\text{,}\)</span> <span class="process-math">\(f(2)=-2\text{,}\)</span> <span class="process-math">\(f(4)=1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-4-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-4-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-4-1-1-1-2">
+<div class="para" id="ex-4-4-4-1-1-1-2-1">
+<span class="process-math">\(\lim\limits_{x\to-\infty} f(x)=-\infty\text{,}\)</span> <span class="process-math">\(\lim\limits_{x\to\infty} f(x)=2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-4-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-4-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-4-1-1-1-3">
+<div class="para" id="ex-4-4-4-1-1-1-3-1">
+<span class="process-math">\(\lim\limits_{x\to-1^-} f(x)=-\infty\text{,}\)</span> <span class="process-math">\(\lim\limits_{x\to-1^+} f(x)=\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-4-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-4-1-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-4-1-1-1-4">
+<div class="para" id="ex-4-4-4-1-1-1-4-1">Sign chart for <span class="process-math">\(f'\)</span> and <span class="process-math">\(f''\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-4-1-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-4-1-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l1 t1 lines"><span class="process-math">\(x\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\((-\infty,-3)\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\((-3,-1)\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\((-1,2)\)</span></td>
+<td class="c m b1 r0 l0 t1 lines"><span class="process-math">\((2,4)\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\((4,\infty)\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(f'(x)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(+\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(-\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(-\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(+\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(+\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(f''(x)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(-\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(-\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(+\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(+\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(-\)</span></td>
+</tr>
+</table></div>
+<div class="solutions">
+<details id="ex-4-4-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l0 t0 lines">Interval</td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((-\infty,-3)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((-3,-1)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((-1,2)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((2,4)\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\((4,\infty)\)</span></td>
+</tr>
+<tr>
+<td class="c m b0 r1 l0 t0 lines">Shape</td>
+<td class="c m b0 r0 l0 t0 lines">inc<br>cc down</td>
+<td class="c m b0 r0 l0 t0 lines">dec<br>cc down</td>
+<td class="c m b0 r0 l0 t0 lines">dec<br>cc up</td>
+<td class="c m b0 r0 l0 t0 lines">inc<br>cc up</td>
+<td class="c m b0 r0 l0 t0 lines">inc<br>cc down</td>
+</tr>
+</table></div>
+<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="generated/latex-image/fig-4-4-ex4-graph.svg" role="img" class="contained" alt="Graph on a grid with the vertical asymptote x = -1 and the horizontal asymptote y = 2: rising from the bottom left to a local max at (-3, 4), falling to minus infinity at x = -1; coming down from plus infinity just right of x = -1 to a local min at (2, -2), rising through an inflection point at (4, 1) and levelling off toward y = 2."></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 18.8.1"><a tabindex="-1" href="#ex-4-4-4-2" title="Copy heading and permalink for Solution 18.8.1" aria-label="Copy heading and permalink for Solution 18.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18.8"><a tabindex="-1" href="#ex-4-4-4" title="Copy heading and permalink for Example 18.8" aria-label="Copy heading and permalink for Example 18.8">🔗</a></div>
+</article>
+<article class="example example-like" id="ex-4-4-5"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="ex-4-4-5-1-1">Suppose <span class="process-math">\(f\)</span> is continuous on <span class="process-math">\((-\infty,\infty)\text{.}\)</span> Below is the graph of the <em class="emphasis">derivative</em> of <span class="process-math">\(f\text{,}\)</span> <span class="process-math">\(y=f'(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="generated/latex-image/fig-4-4-ex5.svg" role="img" class="contained" alt="Graph of y = f’(x) for x from -1 to 10, with a dashed vertical asymptote at x = 3: rising from near 0 to a peak at x = 1, crossing zero at x = 2 and plunging to minus infinity at x = 3; coming up from minus infinity on the right of x = 3, crossing zero at x = 4, a hump with its top at x = 5, touching zero at x = 7, a hump with its top at x = 8, crossing zero at x = 9 and falling."></div> 
+<div class="para" id="ex-4-4-5-1-3">Find the following: critical points of <span class="process-math">\(f\text{,}\)</span> intervals of increase and decrease of <span class="process-math">\(f\text{,}\)</span> location of local extrema, intervals where <span class="process-math">\(f\)</span> is concave up/down, location of inflection points.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-4-4-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-4-4-5-2-1">
+<ul class="disc" id="ex-4-4-5-2-1-1">
+<li id="ex-4-4-5-2-1-1-1">
+<div class="para logical" id="ex-4-4-5-2-1-1-1-1">
+<div class="para">Critical points of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-4-4-5-2-1-1-1-1-2">
+\begin{align*}
+\amp x=2,4,7,9 \amp \amp (f'=0)\\
+\amp x=3 \amp \amp (f' \text{ DNE})
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-2">
+<div class="para" id="ex-4-4-5-2-1-1-2-1">
+<span class="process-math">\(f\)</span> increasing: <span class="process-math">\((-\infty,2]\text{,}\)</span> <span class="process-math">\([4,9]\)</span> <span class="process-math">\(\quad (f'&gt;0)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-3">
+<div class="para" id="ex-4-4-5-2-1-1-3-1">
+<span class="process-math">\(f\)</span> decreasing: <span class="process-math">\([2,4]\text{,}\)</span> <span class="process-math">\([9,\infty)\)</span> <span class="process-math">\(\quad (f'&lt;0)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-4">
+<div class="para" id="ex-4-4-5-2-1-1-4-1">Local max. at <span class="process-math">\(x=2,9\)</span> <span class="process-math">\(\quad (f' + \text{ to } -)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-5">
+<div class="para" id="ex-4-4-5-2-1-1-5-1">Local min. at <span class="process-math">\(x=4\)</span> <span class="process-math">\(\quad (f' - \text{ to } +)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-6">
+<div class="para" id="ex-4-4-5-2-1-1-6-1">
+<span class="process-math">\(f\)</span> concave up on <span class="process-math">\((-\infty,1]\text{,}\)</span> <span class="process-math">\([3,5]\text{,}\)</span> <span class="process-math">\([7,8]\)</span> <span class="process-math">\(\quad (f' \nearrow)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-7">
+<div class="para" id="ex-4-4-5-2-1-1-7-1">
+<span class="process-math">\(f\)</span> concave down on <span class="process-math">\([1,3]\text{,}\)</span> <span class="process-math">\([5,7]\text{,}\)</span> <span class="process-math">\([8,\infty)\)</span> <span class="process-math">\(\quad (f' \searrow)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-4-4-5-2-1-1-8">
+<div class="para" id="ex-4-4-5-2-1-1-8-1">Inflection points at <span class="process-math">\(x=1,3,5,7,8\)</span> <span class="process-math">\(\quad (\text{concavity changes})\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1-1-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-4-4-5-2-1-1-8" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-4-4-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 18.9.1"><a tabindex="-1" href="#ex-4-4-5-2" title="Copy heading and permalink for Solution 18.9.1" aria-label="Copy heading and permalink for Solution 18.9.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18.9"><a tabindex="-1" href="#ex-4-4-5" title="Copy heading and permalink for Example 18.9" aria-label="Copy heading and permalink for Example 18.9">🔗</a></div>
+</article>
+<div class="para" id="sec-4-4-15">For practice problems on this topic, head to the <a href="ws-4-4.html" class="internal" title="Worksheet: Worksheet 18: Concavity and Curve Sketching (§4.4)">Worksheet</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-4-4-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Section: Lecture Notes 18: Concavity and Curve Sketching (§4.4)"><a tabindex="-1" href="#sec-4-4" title="Copy heading and permalink for Section: Lecture Notes 18: Concavity and Curve Sketching (§4.4)" aria-label="Copy heading and permalink for Section: Lecture Notes 18: Concavity and Curve Sketching (§4.4)">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="lecture-4-4.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ws-4-4.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
