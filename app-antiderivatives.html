@@ -20,14 +20,13 @@
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
 <style>
-@counter-style ptx-marker-1 { system: extends lower-roman; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
 @counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
-@counter-style ptx-marker-4 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
-@counter-style ptx-marker-5 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-6 { system: extends upper-roman; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-7 { system: extends decimal; prefix: '('; suffix: ') '; }
-@counter-style ptx-marker-8 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-4 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-5 { system: extends upper-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-7 { system: extends lower-roman; prefix: '('; suffix: ') '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -377,7 +376,7 @@ eBookConfig.enable_chatcodes =  false;
 </h1>
 <section class="paragraphs" id="par-anti-standard"><h2 class="heading"><span class="title">Standard antiderivatives.</span></h2>
 <div class="para logical" id="par-anti-standard-2">
-<ol class="decimal" style="list-style: ptx-marker-7;" id="par-anti-standard-2-1">
+<ol class="decimal" style="list-style: ptx-marker-6;" id="par-anti-standard-2-1">
 <li id="par-anti-standard-2-1-1">
 <div class="para" id="p-derived-par-anti-standard-2-1-1">
 <span class="process-math">\(\Int x^n\,dx = \dfrac{x^{n+1}}{n+1}+C\text{,}\)</span> <span class="process-math">\((n \neq -1)\)</span>
@@ -457,7 +456,7 @@ eBookConfig.enable_chatcodes =  false;
 </section>
 <section class="paragraphs" id="par-anti-rules"><h2 class="heading"><span class="title">Rules for antiderivatives.</span></h2>
 <div class="para logical" id="par-anti-rules-2">
-<ol class="decimal" style="list-style: ptx-marker-7;" id="par-anti-rules-2-1">
+<ol class="decimal" style="list-style: ptx-marker-6;" id="par-anti-rules-2-1">
 <li id="par-anti-rules-2-1-1">
 <div class="para" id="p-derived-par-anti-rules-2-1-1"><span class="process-math">\(\displaystyle \Int (f(x)+g(x))\,dx = \Int f(x)\,dx+\Int g(x)\,dx\)</span></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#par-anti-rules-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>

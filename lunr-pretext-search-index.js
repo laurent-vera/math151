@@ -160,7 +160,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 2: Review of Selected Precalculus Topics (§1.2–1.6)",
-  "body": "  Lecture Notes :  Lecture Notes      Calculating with composites and inverses of common functions  Evaluating expressions and solving equations involving exponential, logarithmic, trigonometric and inverse trigonometric functions      A. Function composition    Composition of functions   Recall that if are two functions, then is the function defined by:       Let and . Then    Let .  Find pairs of functions and such that using the given information.   If , then .  If , then .  If , then .  If , then .       B. Inverse functions    Inverse function   If is one-to-one with domain and range , its inverse is the function with domain and range such that:     Equivalently,   Inverse function property     is not one-to-one on , but it is on . Inverse is .   The parabola y = x^2 (its left half faded), the dashed line y = x, and the curve y = square root of x, which is the reflection of the right half of the parabola across y = x.       Square root of a square  only if . In general:    If then ( constant).    The exponential curve y = a^x through (0,1), the logarithm curve y = log_a(x) through (1,0), and the dashed line y = x between them.         Domain Range              , , are not one-to-one we restrict their domains to define their inverses.     y = sin(x), drawn solid from (-pi\/2,-1) to (pi\/2,1) and faded outside that interval.    has range     y = cos(x), drawn solid from (0,1) to (pi,-1) and faded outside that interval.    has range     y = tan(x), drawn solid between the dashed vertical asymptotes x = -pi\/2 and x = pi\/2, with faded pieces of the neighbouring branches.    has range       Evaluate the following:     because .     because .     because is in and .      ! This is because is not in .        Solve each equation.          Apply the inverse function of , which is to both sides.             solve for .     Graphical interpretation:   The circle x^2 + y^2 = 36: its upper half is y = square root of (36 - x^2) and its lower half is y = minus the square root; a vertical line meets the circle at two points.    Two intersection points with each vertical line between and  two solutions.       Trigonometry review: .   For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Calculating with composites and inverses of common functions  Evaluating expressions and solving equations involving exponential, logarithmic, trigonometric and inverse trigonometric functions      A. Function composition    Composition of functions   Recall that if are two functions, then is the function defined by:        Let and . Evaluate , and .           Let .  Given a function or , find the function or such that .           If , then .  If , then .  If , then .  If , then .        B. Inverse functions    Inverse function   If is one-to-one with domain and range , its inverse is the function with domain and range such that:     An equivalent way to define inverse functions is using the inverse function property ,   Inverse function property     is not one-to-one on , but it is on . The inverse is .   The parabola y = x^2 (its left half faded), the dashed line y = x, and the curve y = square root of x, which is the reflection of the right half of the parabola across y = x.       Square root of a square  We have only if . In general:    If then ( constant).    The exponential curve y = a^x through (0,1), the logarithm curve y = log_a(x) through (1,0), and the dashed line y = x between them.         Domain Range              The functions , , are not one-to-one on their natural domains. We restrict their domains to define their inverses (similar to square root).     y = sin(x), drawn solid from (-pi\/2,-1) to (pi\/2,1) and faded outside that interval.    has range     y = cos(x), drawn solid from (0,1) to (pi,-1) and faded outside that interval.    has range     y = tan(x), drawn solid between the dashed vertical asymptotes x = -pi\/2 and x = pi\/2, with faded pieces of the neighbouring branches.    has range       Evaluate the following:     because .     because .     because is in and .      ! This is because is not in .        Solve each equation.          Apply the inverse function of , which is to both sides.             , solve for .     Graphical interpretation:   The circle x^2 + y^2 = 36: its upper half is y = square root of (36 - x^2) and its lower half is y = minus the square root; a vertical line meets the circle at two points.    The curve has two intersection points with each vertical line between and , which corresponds to the two algebraic solutions we found.       Trigonometry review: .   For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-1-2-6",
@@ -187,7 +187,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.2",
   "title": "",
-  "body": " Let and . Then  "
+  "body": "  Let and . Evaluate , and .        "
 },
 {
   "id": "ex-1-2-6-2",
@@ -196,7 +196,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.3",
   "title": "",
-  "body": " Let .  Find pairs of functions and such that using the given information.   If , then .  If , then .  If , then .  If , then .   "
+  "body": "  Let .  Given a function or , find the function or such that .           If , then .  If , then .  If , then .  If , then .    "
 },
 {
   "id": "def-1-2-6-inverse",
@@ -214,7 +214,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.5",
   "title": "",
-  "body": " is not one-to-one on , but it is on . Inverse is .   The parabola y = x^2 (its left half faded), the dashed line y = x, and the curve y = square root of x, which is the reflection of the right half of the parabola across y = x.    "
+  "body": " is not one-to-one on , but it is on . The inverse is .   The parabola y = x^2 (its left half faded), the dashed line y = x, and the curve y = square root of x, which is the reflection of the right half of the parabola across y = x.    "
 },
 {
   "id": "warn-1-2-6-sqrt",
@@ -223,7 +223,7 @@ var ptx_lunr_docs = [
   "type": "Warning",
   "number": "2.6",
   "title": "Square root of a square.",
-  "body": " Square root of a square  only if . In general:  "
+  "body": " Square root of a square  We have only if . In general:  "
 },
 {
   "id": "ex-1-2-6-4",
@@ -241,7 +241,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.8",
   "title": "",
-  "body": " , , are not one-to-one we restrict their domains to define their inverses.     y = sin(x), drawn solid from (-pi\/2,-1) to (pi\/2,1) and faded outside that interval.    has range     y = cos(x), drawn solid from (0,1) to (pi,-1) and faded outside that interval.    has range     y = tan(x), drawn solid between the dashed vertical asymptotes x = -pi\/2 and x = pi\/2, with faded pieces of the neighbouring branches.    has range    "
+  "body": " The functions , , are not one-to-one on their natural domains. We restrict their domains to define their inverses (similar to square root).     y = sin(x), drawn solid from (-pi\/2,-1) to (pi\/2,1) and faded outside that interval.    has range     y = cos(x), drawn solid from (0,1) to (pi,-1) and faded outside that interval.    has range     y = tan(x), drawn solid between the dashed vertical asymptotes x = -pi\/2 and x = pi\/2, with faded pieces of the neighbouring branches.    has range    "
 },
 {
   "id": "ex-1-2-6-6",
@@ -259,7 +259,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.10",
   "title": "",
-  "body": "  Solve each equation.          Apply the inverse function of , which is to both sides.             solve for .     Graphical interpretation:   The circle x^2 + y^2 = 36: its upper half is y = square root of (36 - x^2) and its lower half is y = minus the square root; a vertical line meets the circle at two points.    Two intersection points with each vertical line between and  two solutions.    "
+  "body": "  Solve each equation.          Apply the inverse function of , which is to both sides.             , solve for .     Graphical interpretation:   The circle x^2 + y^2 = 36: its upper half is y = square root of (36 - x^2) and its lower half is y = minus the square root; a vertical line meets the circle at two points.    The curve has two intersection points with each vertical line between and , which corresponds to the two algebraic solutions we found.    "
 },
 {
   "id": "ws-1-2-6",
