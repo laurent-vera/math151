@@ -475,7 +475,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 4: One-Sided Limits (§2.4)",
-  "body": "  Lecture Notes :  Lecture Notes      Calculating one-sided limits involving piecewise functions (including absolute values)  Expressing the relationship between one-sided and two-sided limits      A. One-sided limits    One-sided limits   Limit from the right:  : goes to and .  Limit from the left:  : goes to and .    Graphically:    A function with a jump at x = 1: the left piece rises to an open circle at (1,3); the right piece starts at an open circle at (1,2), dips and rises again.    ,      Relationship between one-sided and two-sided limits    More explicitly, this means that:  If left and right limits are different, the two-sided limit does not exist (DNE).  If left and right limits are equal, the two-sided limit exists and is equal to both one-sided limits.      Let Find and .     is a transition point of , so we use one-sided limits:      A number line split at 1 and 3: f(x) = x^2 + 1 for x < 1, 9 - x between 1 and 3, and (3-x)\/(3 - square root of (x+6)) for x > 3.     Since , then (jump).   Same at :       Since , .      Evaluate .    Recall .     So   The V-shaped graph of y = |x + 1|: the line y = -(x+1) for x < -1 and the line y = x + 1 for x >= -1, meeting at (-1, 0).     Since , .    Graph of y = (2x+2)\/|x+1|: the horizontal line y = 2 for x > -1 and y = -2 for x < -1, with open circles at (-1, 2) and (-1, -2).    Jump at .      You try!   Evaluate or explain why it does not exist.    Recall that  Since we have a different expression to the left and right of 7, we use one-sided limits.    Right limit: ( so )   Left limit ( so )   Since , .    Graph of y = |x-7|\/(x^2-49): for x > 7 a curve starting at an open circle at height 1\/14 and decreasing slowly; for x < 7 a curve rising to an open circle at height -1\/14.    Jump at .       B. Trigonometric limits  Sine and cosine are nice functions:    The graphs of y = cos(x) and y = sin(x) over two periods, crossing the y-axis at 1 and 0.       What about ? , so indeterminate.   Graph of y = sin(theta)\/theta: a wave that decays on both sides, with its peak at the open circle (0, 1) on the dashed line y = 1.      Limit of as goes to 0          , but .   But .     Evaluate .         Evaluate .         You try!   Evaluate the following:                   Evaluate .         For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Calculating one-sided and two-sided limits involving piecewise functions (including absolute values)  Calculating limits involving trigonometric functions whose argument approaches 0      A. One-sided limits    One-sided limits   Limit from the right:  means that goes to and .  Limit from the left:  means that goes to and .    Graphically:    A function with a jump at x = 1: the left piece rises to an open circle at (1,3); the right piece starts at an open circle at (1,2), dips and rises again.    ,      Relationship between one-sided and two-sided limits    More explicitly, this means that:  If the left and right limits are different, then the two-sided limit does not exist (DNE).  If the left and right limits are equal, then the two-sided limit exists and is equal to both one-sided limits.      Let Find and .     Observe that is a transition point of , meaning that is given by a different formula to the left and right of . So we inspect the one-sided limits:      A number line split at 1 and 3: f(x) = x^2 + 1 for x < 1, 9 - x between 1 and 3, and (3-x)\/(3 - square root of (x+6)) for x > 3.     Since , we conclude that (jump).   Similar process at , whihc is another transition point of :       Since , we conclude that .      Evaluate .    Recall .     So   The V-shaped graph of y = |x + 1|: the line y = -(x+1) for x < -1 and the line y = x + 1 for x >= -1, meeting at (-1, 0).    Since we have different formulas to the left and right of , we will inspect one-sided limits:  Since , .    Graph of y = (2x+2)\/|x+1|: the horizontal line y = 2 for x > -1 and y = -2 for x < -1, with open circles at (-1, 2) and (-1, -2).    Jump at .      You try!   Evaluate or explain why it does not exist.    Recall that  Since we have a different formula to the left and right of 7, we inspect the one-sided limits.    Right limit: ( so )   Left limit ( so )   Since , .    Graph of y = |x-7|\/(x^2-49): for x > 7 a curve starting at an open circle at height 1\/14 and decreasing slowly; for x < 7 a curve rising to an open circle at height -1\/14.    Jump at .       B. Trigonometric limits  Sine and cosine are nice functions:    The graphs of y = cos(x) and y = sin(x) over two periods, crossing the y-axis at 1 and 0.       What about ? , so indeterminate.   Graph of y = sin(theta)\/theta: a wave that decays on both sides, with its peak at the open circle (0, 1) on the dashed line y = 1.      Limit of as goes to 0          does not say that , but . The statement is false without limits: the function is nowehere equal to 1.  can be applied when is replaced by other expressions approaching 0; for example:  However, note that (not the same in sine and the denominator).     Evaluate .         Evaluate .         You try!   Evaluate the following:                   Evaluate .         For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-2-4",
@@ -484,7 +484,7 @@ var ptx_lunr_docs = [
   "type": "Objectives",
   "number": "",
   "title": "",
-  "body": "  Calculating one-sided limits involving piecewise functions (including absolute values)  Expressing the relationship between one-sided and two-sided limits   "
+  "body": "  Calculating one-sided and two-sided limits involving piecewise functions (including absolute values)  Calculating limits involving trigonometric functions whose argument approaches 0   "
 },
 {
   "id": "def-2-4-one-sided",
@@ -493,7 +493,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "4.1",
   "title": "One-sided limits.",
-  "body": " One-sided limits   Limit from the right:  : goes to and .  Limit from the left:  : goes to and .   "
+  "body": " One-sided limits   Limit from the right:  means that goes to and .  Limit from the left:  means that goes to and .   "
 },
 {
   "id": "ex-2-4-1",
@@ -502,7 +502,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "4.2",
   "title": "",
-  "body": "  Let Find and .     is a transition point of , so we use one-sided limits:      A number line split at 1 and 3: f(x) = x^2 + 1 for x < 1, 9 - x between 1 and 3, and (3-x)\/(3 - square root of (x+6)) for x > 3.     Since , then (jump).   Same at :       Since , .   "
+  "body": "  Let Find and .     Observe that is a transition point of , meaning that is given by a different formula to the left and right of . So we inspect the one-sided limits:      A number line split at 1 and 3: f(x) = x^2 + 1 for x < 1, 9 - x between 1 and 3, and (3-x)\/(3 - square root of (x+6)) for x > 3.     Since , we conclude that (jump).   Similar process at , whihc is another transition point of :       Since , we conclude that .   "
 },
 {
   "id": "ex-2-4-2",
@@ -511,7 +511,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "4.3",
   "title": "",
-  "body": "  Evaluate .    Recall .     So   The V-shaped graph of y = |x + 1|: the line y = -(x+1) for x < -1 and the line y = x + 1 for x >= -1, meeting at (-1, 0).     Since , .    Graph of y = (2x+2)\/|x+1|: the horizontal line y = 2 for x > -1 and y = -2 for x < -1, with open circles at (-1, 2) and (-1, -2).    Jump at .    "
+  "body": "  Evaluate .    Recall .     So   The V-shaped graph of y = |x + 1|: the line y = -(x+1) for x < -1 and the line y = x + 1 for x >= -1, meeting at (-1, 0).    Since we have different formulas to the left and right of , we will inspect one-sided limits:  Since , .    Graph of y = (2x+2)\/|x+1|: the horizontal line y = 2 for x > -1 and y = -2 for x < -1, with open circles at (-1, 2) and (-1, -2).    Jump at .    "
 },
 {
   "id": "ex-2-4-3",
@@ -520,7 +520,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "4.4",
   "title": "You try!",
-  "body": " You try!   Evaluate or explain why it does not exist.    Recall that  Since we have a different expression to the left and right of 7, we use one-sided limits.    Right limit: ( so )   Left limit ( so )   Since , .    Graph of y = |x-7|\/(x^2-49): for x > 7 a curve starting at an open circle at height 1\/14 and decreasing slowly; for x < 7 a curve rising to an open circle at height -1\/14.    Jump at .    "
+  "body": " You try!   Evaluate or explain why it does not exist.    Recall that  Since we have a different formula to the left and right of 7, we inspect the one-sided limits.    Right limit: ( so )   Left limit ( so )   Since , .    Graph of y = |x-7|\/(x^2-49): for x > 7 a curve starting at an open circle at height 1\/14 and decreasing slowly; for x < 7 a curve rising to an open circle at height -1\/14.    Jump at .    "
 },
 {
   "id": "thm-2-4-sin-over-theta",
@@ -538,7 +538,7 @@ var ptx_lunr_docs = [
   "type": "Remark",
   "number": "4.6",
   "title": "",
-  "body": "  , but .   But .  "
+  "body": "  does not say that , but . The statement is false without limits: the function is nowehere equal to 1.  can be applied when is replaced by other expressions approaching 0; for example:  However, note that (not the same in sine and the denominator).  "
 },
 {
   "id": "ex-2-4-4",
