@@ -313,7 +313,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 3: Limit of a Function and Limit Laws (§2.2)",
-  "body": "  Lecture Notes :  Lecture Notes      Evaluating limits using Limit Laws or algebra  Applying the Squeeze Theorem to evaluate certain limits       Limit Laws   If and then:    Upshot: limits are compatible with all standard algebraic operations.   How to calculate limits in practice?  For nice functions on their domain, limits can be evaluated by direct substitution:  Nice includes: rational, exponential, logarithmic, trig, inverse trig and their combinations.   (More on this in : .)    What if substitution gives something undefined?  Limit may or may not exist, more work needed.      Evaluate .    : substitution gives : indeterminate form, more work needed  Graphical interpretation: has a hole at .    Graph of y = (x+3)\/(x^2-9): a curve below the x-axis, falling to the right, with a hole at x = -3 at height -1\/6.    undefined but .      Why is indeterminate?   All three of these have the form . A form can resolve to any number, or even .     Evaluate .      limit is infinite, DNE.  has an asymptote at .   Why? As the denominator gets closer to 0, the fraction grows without bounds.   Graphical interpretation:   Graph near the vertical asymptote x = 6: to the right of it the curve comes down from very high values towards the x-axis; to the left it plunges to very negative values.        You try!   Evaluate the limit or determine if it does not exist.      : substitution gives : more work needed.  Multiply top and bottom by conjugate       : substitution gives : more work needed.  So  .         Find using the information given.    .       .     Since the limit exists, it cannot have the form and it must be .  So .       Squeeze \/ Sandwich Theorem     Three curves: y = h(x) on top, y = g(x) at the bottom and an oscillating y = f(x) between them; all three meet at the point (a, L), shown as an open circle.     If  for , and  ,  then       When to use the Squeeze Theorem  Squeeze Theorem is useful for limits involving infinitely oscillating functions, such as or near .      Evaluate .    We have  and : same value, so by Squeeze Theorem.     y = cos(1\/x), oscillating faster and faster between -1 and 1 near x = 0; its limit at 0 does not exist.     y = x^2 cos(1\/x), oscillating between the parabolas y = x^2 above and y = -x^2 below, squeezed to 0 at x = 0.        You try!   Evaluate .    We know that    and : Same value, so by Squeeze Theorem:       Suppose that:    Can we evaluate ?   so by Squeeze Theorem.   The value is irrelevant.     Can we evaluate ?   Different, so Squeeze Theorem does not apply.  Not enough information to evaluate .   We cannot conclude that DNE! We just do not have enough information to say anything about this limit.      For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Evaluating limits using Limit Laws or algebra  Applying the Squeeze Theorem to evaluate certain limits       Limit Laws   If and then:    Upshot: limits are compatible with all standard algebraic operations.   How to calculate limits in practice?  For nice functions on their domain, limits can be evaluated by direct substitution:  Nice functions include: rational, exponential, logarithmic, trigonometric, inverse trigonometric and their combinations. (More on this in : .)    What if substitution gives something undefined?  In that case, the limit may or may not exist: more work is needed.      Evaluate .    : substitution gives , which is an indeterminate form , so more work is needed.  Graphical interpretation: has a hole at .    Graph of y = (x+3)\/(x^2-9): a curve below the x-axis, falling to the right, with a hole at x = -3 at height -1\/6.    undefined but .      Why is indeterminate?   Indeterminate means that the limit cannot be determined by the separate limits of its parts. Here are some examples showing why is indeterminate:  All three limits have the form , but evaluate to different numbers. A form can resolve to any number, or even .     Evaluate .      The form indicates that the limit is infinite, so it .   To understand why a limit of the form is infinite, consider the following: As the denominator gets closer to 0, the fraction grows without bounds.  Graphical interpretation: has an asymptote at .    Graph near the vertical asymptote x = 6: to the right of it the curve comes down from very high values towards the x-axis; to the left it plunges to very negative values.       You try!   Evaluate the limit or determine if it does not exist.      : substitution gives : more work needed.  Multiply top and bottom by conjugate of the radical expression:       : substitution gives : more work needed.  So  .         Find using the given information.    .       .     Since the limit exists, it cannot have the form and it must be .  So .       Squeeze \/ Sandwich Theorem     Three curves: y = h(x) on top, y = g(x) at the bottom and an oscillating y = f(x) between them; all three meet at the point (a, L), shown as an open circle.     Suppose that  for , and  .  Then .       When to use the Squeeze Theorem  The Squeeze Theorem is useful for limits involving infinitely oscillating functions, such as or near .      Evaluate .    We have  We have and . The value is the same, so by the Squeeze Theorem:     y = cos(1\/x), oscillating faster and faster between -1 and 1 near x = 0; its limit at 0 does not exist.     y = x^2 cos(1\/x), oscillating between the parabolas y = x^2 above and y = -x^2 below, squeezed to 0 at x = 0.        You try!   Evaluate .    We know that    We have and . The value is the same, so by the Squeeze Theorem:       Suppose that:    What can we say about ?   We have Since the values are the same, by the Squeeze Theorem.   The value is irrelevant.     What can we say about ?   We have The values are different , so the Squeeze Theorem does not apply. There is not enough information to say anything about .   We cannot conclude that DNE! There is just nothing we can say about this limit from the information given.      For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-2-2",
@@ -340,7 +340,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.2",
   "title": "",
-  "body": "  Evaluate .    : substitution gives : indeterminate form, more work needed  Graphical interpretation: has a hole at .    Graph of y = (x+3)\/(x^2-9): a curve below the x-axis, falling to the right, with a hole at x = -3 at height -1\/6.    undefined but .    "
+  "body": "  Evaluate .    : substitution gives , which is an indeterminate form , so more work is needed.  Graphical interpretation: has a hole at .    Graph of y = (x+3)\/(x^2-9): a curve below the x-axis, falling to the right, with a hole at x = -3 at height -1\/6.    undefined but .    "
 },
 {
   "id": "ex-2-2-2",
@@ -349,7 +349,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.3",
   "title": "",
-  "body": "  Evaluate .      limit is infinite, DNE.  has an asymptote at .   Why? As the denominator gets closer to 0, the fraction grows without bounds.   Graphical interpretation:   Graph near the vertical asymptote x = 6: to the right of it the curve comes down from very high values towards the x-axis; to the left it plunges to very negative values.      "
+  "body": "  Evaluate .      The form indicates that the limit is infinite, so it .   To understand why a limit of the form is infinite, consider the following: As the denominator gets closer to 0, the fraction grows without bounds.  Graphical interpretation: has an asymptote at .    Graph near the vertical asymptote x = 6: to the right of it the curve comes down from very high values towards the x-axis; to the left it plunges to very negative values.     "
 },
 {
   "id": "ex-2-2-3",
@@ -358,7 +358,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.4",
   "title": "You try!",
-  "body": " You try!   Evaluate the limit or determine if it does not exist.      : substitution gives : more work needed.  Multiply top and bottom by conjugate       : substitution gives : more work needed.  So  .    "
+  "body": " You try!   Evaluate the limit or determine if it does not exist.      : substitution gives : more work needed.  Multiply top and bottom by conjugate of the radical expression:       : substitution gives : more work needed.  So  .    "
 },
 {
   "id": "ex-2-2-4",
@@ -367,7 +367,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.5",
   "title": "",
-  "body": "   Find using the information given.    .       .     Since the limit exists, it cannot have the form and it must be .  So .    "
+  "body": "   Find using the given information.    .       .     Since the limit exists, it cannot have the form and it must be .  So .    "
 },
 {
   "id": "thm-2-2-squeeze",
@@ -376,7 +376,7 @@ var ptx_lunr_docs = [
   "type": "Theorem",
   "number": "3.6",
   "title": "Squeeze \/ Sandwich Theorem.",
-  "body": " Squeeze \/ Sandwich Theorem     Three curves: y = h(x) on top, y = g(x) at the bottom and an oscillating y = f(x) between them; all three meet at the point (a, L), shown as an open circle.     If  for , and  ,  then    "
+  "body": " Squeeze \/ Sandwich Theorem     Three curves: y = h(x) on top, y = g(x) at the bottom and an oscillating y = f(x) between them; all three meet at the point (a, L), shown as an open circle.     Suppose that  for , and  .  Then .    "
 },
 {
   "id": "tip-2-2-squeeze",
@@ -385,7 +385,7 @@ var ptx_lunr_docs = [
   "type": "Tip",
   "number": "3.7",
   "title": "When to use the Squeeze Theorem.",
-  "body": " When to use the Squeeze Theorem  Squeeze Theorem is useful for limits involving infinitely oscillating functions, such as or near .  "
+  "body": " When to use the Squeeze Theorem  The Squeeze Theorem is useful for limits involving infinitely oscillating functions, such as or near .  "
 },
 {
   "id": "ex-2-2-5",
@@ -394,7 +394,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.8",
   "title": "",
-  "body": "  Evaluate .    We have  and : same value, so by Squeeze Theorem.     y = cos(1\/x), oscillating faster and faster between -1 and 1 near x = 0; its limit at 0 does not exist.     y = x^2 cos(1\/x), oscillating between the parabolas y = x^2 above and y = -x^2 below, squeezed to 0 at x = 0.      "
+  "body": "  Evaluate .    We have  We have and . The value is the same, so by the Squeeze Theorem:     y = cos(1\/x), oscillating faster and faster between -1 and 1 near x = 0; its limit at 0 does not exist.     y = x^2 cos(1\/x), oscillating between the parabolas y = x^2 above and y = -x^2 below, squeezed to 0 at x = 0.      "
 },
 {
   "id": "ex-2-2-6",
@@ -403,7 +403,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.9",
   "title": "You try!",
-  "body": " You try!   Evaluate .    We know that    and : Same value, so by Squeeze Theorem:   "
+  "body": " You try!   Evaluate .    We know that    We have and . The value is the same, so by the Squeeze Theorem:   "
 },
 {
   "id": "ex-2-2-7",
@@ -412,7 +412,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.10",
   "title": "",
-  "body": "  Suppose that:    Can we evaluate ?   so by Squeeze Theorem.   The value is irrelevant.     Can we evaluate ?   Different, so Squeeze Theorem does not apply.  Not enough information to evaluate .   We cannot conclude that DNE! We just do not have enough information to say anything about this limit.    "
+  "body": "  Suppose that:    What can we say about ?   We have Since the values are the same, by the Squeeze Theorem.   The value is irrelevant.     What can we say about ?   We have The values are different , so the Squeeze Theorem does not apply. There is not enough information to say anything about .   We cannot conclude that DNE! There is just nothing we can say about this limit from the information given.    "
 },
 {
   "id": "ws-2-2",
