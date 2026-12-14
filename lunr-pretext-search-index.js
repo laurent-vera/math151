@@ -610,7 +610,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 5: Continuity (§2.5)",
-  "body": "  Lecture Notes :  Lecture Notes      Identifying where functions are continuous  Applying the Intermediate Value Theorem to show that certain equations have solutions     Intuition for continuity:  is continuous if its graph has no holes or breaks.    Continuity   Precise definition:  This means that:  exists ( is in the domain of ).  exists ( ).  .   We say that is discontinuous (or has a discontinuity ) at if is not continuous at .  We say that is continuous on an interval  if is continuous at every point in .      One-sided continuity    is left-continuous at if .  is right-continuous at if .          In previous lectures, we said that for nice functions, . Continuous is the new word for nice .  The following functions are continuous on their domain: rational, exponential, logarithmic, trig, inverse trig and their combinations.       Let be the function graphed below.   Graph of f on [-3,3]: a short piece from the filled point (-3,2) down to the filled point (-2,1); then a curve from an open circle at (-2,-1) dipping and rising through the filled point (0,2) to a hole at (1,3) and down to the filled point (3,1); a separate filled point at (1,-1).     Is continuous at ? Yes, because and .  Is continuous at ? No, because : jump discontinuity.  Is continuous at ? No because : removable discontinuity (hole).      Other types of discontinuities:    A curve rising without bound as x approaches c from the left; to the right of c the graph starts at a filled point and rises slowly.    infinite discontinuity at .     A curve that oscillates faster and faster as x approaches c from the left.    essential discontinuity (e.g. infinite oscillation).      Let Find the value of that makes continuous at .      is continuous at if : .      Graph of y = sin(3x)\/x: a wave decaying on both sides with its peak at an open circle at (0,3).    removable discontinuity at     The same graph with the hole filled: the point (0,3) is now on the curve.    continuous extension at         Find the values of for which the following function is continuous everywhere.    Values where may be discontinuous: .  At :      For continuity at , we need (I).  At :     For continuity at , we need (II).  Now solve .  (II) (I): .  Plug into (I): .         Intermediate Value Theorem (IVT)     A continuous curve y = f(x) from (a, f(a)) to (b, f(b)); a horizontal dashed line at height y0, between f(a) and f(b), meets the curve at x0.    If is continuous on and is between and , then there exists in such that .         The IVT guarantees the existence of at least one , but there could be more.    A continuous curve from (a, f(a)) to (b, f(b)) that crosses the dashed level y0 three times.      The theorem does not say how to find ; it just guarantees its existence.  The theorem does not hold for discontinuous functions.    If is discontinuous on , it may skip some intermediate values between and .   A function from (a, f(a)) to (b, f(b)) with a jump in the middle: the level y0 lies in the gap, so the graph never reaches it.        Show that the equation has a solution in .      We know that:  is continuous on .  .  .   So is an intermediate value between and . By the IVT, there exists in such that      On which of the following intervals is the equation guaranteed to have a solution by the Intermediate Value Theorem?        We know that is continuous on .  For each interval , we need to check if is between and .  a) : , : 3 is not between 0 and ( ) so no solution guaranteed in .   b) : , : 3 is between and so a solution is guaranteed in .  We know there is a solution in .     For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Identifying where functions are continuous  Applying the Intermediate Value Theorem to show that certain equations have solutions     Intuition for continuity:  is continuous if its graph has no holes or breaks.    Continuity   We say that is continuous at if .  This means that:  exists ( is in the domain of ).  exists ( ).  The two are equal: .   We say that is discontinuous (or has a discontinuity ) at if is not continuous at .  We say that is continuous on an interval  if is continuous at every point in .      One-sided continuity   We say that is  left-continuous at if .  right-continuous at if .          In previous lectures, we said that for nice functions, . Continuous is the new word for nice .  The following functions are continuous on their domain: rational, exponential, logarithmic, trigonometric, inverse trigonometric and their combinations.         Let be the function graphed below.   Graph of f on [-3,3]: a short piece from the filled point (-3,2) down to the filled point (-2,1); then a curve from an open circle at (-2,-1) dipping and rising through the filled point (0,2) to a hole at (1,3) and down to the filled point (3,1); a separate filled point at (1,-1).    Determine whether is continuous at and . Justify using limits.    is continuous at because and .  is not continuous at because . We say that has a jump discontinuity .  is not continuous at because . We say that has a removable discontinuity (hole).      Other types of discontinuities:    A curve rising without bound as x approaches c from the left; to the right of c the graph starts at a filled point and rises slowly.    infinite discontinuity at .     A curve that oscillates faster and faster as x approaches c from the left.    essential discontinuity (e.g. infinite oscillation).      Let Find the value of that makes continuous at .    We have:  and .  For to be continuous at , we need , which gives .      Graph of y = sin(3x)\/x: a wave decaying on both sides with its peak at an open circle at (0,3).    removable discontinuity at     The same graph with the hole filled: the point (0,3) is now on the curve.    continuous extension at         Find the values of for which the following function is continuous everywhere.    The -values where may be discontinuous are (the transition points of the piecewise function).  At :      For continuity at , we need (Equation I).  At :     For continuity at , we need (Equation II).  To ensure continuity everywhere, it suffices to solve the system formed by (Equation I) and (Equation II): .  (Equation II) (Equation I) gives .  Plug this into (Equation I): .         Intermediate Value Theorem (IVT)     A continuous curve y = f(x) from (a, f(a)) to (b, f(b)); a horizontal dashed line at height y0, between f(a) and f(b), meets the curve at x0.    If is continuous on and is between and , then there exists in such that .         The IVT guarantees the existence of at least one , but there could be more.    A continuous curve from (a, f(a)) to (b, f(b)) that crosses the dashed level y0 three times.      The theorem does not say how to find ; it just guarantees its existence.  The theorem does not hold for discontinuous functions.    If is discontinuous on , it may skip some intermediate values between and .   A function from (a, f(a)) to (b, f(b)) with a jump in the middle: the level y0 lies in the gap, so the graph never reaches it.        Show that the equation has a solution in .      We know that:  is continuous on .  .  .   So is an intermediate value between and . By the IVT, there exists in such that      On which of the following intervals is the equation guaranteed to have a solution by the Intermediate Value Theorem?        We know that is continuous on .  So for each interval , we need to check if is between and .  a) : and . Since 3 is not between 0 and ( ), no solution is guaranteed in .   b) : and . Since 3 is between and , a solution is guaranteed in .  Therefore, we know there is a solution in .     For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-2-5",
@@ -628,7 +628,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "5.1",
   "title": "Continuity.",
-  "body": " Continuity   Precise definition:  This means that:  exists ( is in the domain of ).  exists ( ).  .   We say that is discontinuous (or has a discontinuity ) at if is not continuous at .  We say that is continuous on an interval  if is continuous at every point in .   "
+  "body": " Continuity   We say that is continuous at if .  This means that:  exists ( is in the domain of ).  exists ( ).  The two are equal: .   We say that is discontinuous (or has a discontinuity ) at if is not continuous at .  We say that is continuous on an interval  if is continuous at every point in .   "
 },
 {
   "id": "def-2-5-one-sided",
@@ -637,7 +637,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "5.2",
   "title": "One-sided continuity.",
-  "body": " One-sided continuity    is left-continuous at if .  is right-continuous at if .    "
+  "body": " One-sided continuity   We say that is  left-continuous at if .  right-continuous at if .    "
 },
 {
   "id": "rem-2-5-nice",
@@ -646,7 +646,7 @@ var ptx_lunr_docs = [
   "type": "Remark",
   "number": "5.3",
   "title": "",
-  "body": "   In previous lectures, we said that for nice functions, . Continuous is the new word for nice .  The following functions are continuous on their domain: rational, exponential, logarithmic, trig, inverse trig and their combinations.   "
+  "body": "   In previous lectures, we said that for nice functions, . Continuous is the new word for nice .  The following functions are continuous on their domain: rational, exponential, logarithmic, trigonometric, inverse trigonometric and their combinations.   "
 },
 {
   "id": "ex-2-5-1",
@@ -655,7 +655,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "5.4",
   "title": "",
-  "body": " Let be the function graphed below.   Graph of f on [-3,3]: a short piece from the filled point (-3,2) down to the filled point (-2,1); then a curve from an open circle at (-2,-1) dipping and rising through the filled point (0,2) to a hole at (1,3) and down to the filled point (3,1); a separate filled point at (1,-1).     Is continuous at ? Yes, because and .  Is continuous at ? No, because : jump discontinuity.  Is continuous at ? No because : removable discontinuity (hole).   "
+  "body": "  Let be the function graphed below.   Graph of f on [-3,3]: a short piece from the filled point (-3,2) down to the filled point (-2,1); then a curve from an open circle at (-2,-1) dipping and rising through the filled point (0,2) to a hole at (1,3) and down to the filled point (3,1); a separate filled point at (1,-1).    Determine whether is continuous at and . Justify using limits.    is continuous at because and .  is not continuous at because . We say that has a jump discontinuity .  is not continuous at because . We say that has a removable discontinuity (hole).   "
 },
 {
   "id": "ex-2-5-2",
@@ -673,7 +673,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "5.6",
   "title": "",
-  "body": "  Let Find the value of that makes continuous at .      is continuous at if : .      Graph of y = sin(3x)\/x: a wave decaying on both sides with its peak at an open circle at (0,3).    removable discontinuity at     The same graph with the hole filled: the point (0,3) is now on the curve.    continuous extension at     "
+  "body": "  Let Find the value of that makes continuous at .    We have:  and .  For to be continuous at , we need , which gives .      Graph of y = sin(3x)\/x: a wave decaying on both sides with its peak at an open circle at (0,3).    removable discontinuity at     The same graph with the hole filled: the point (0,3) is now on the curve.    continuous extension at     "
 },
 {
   "id": "ex-2-5-4",
@@ -682,7 +682,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "5.7",
   "title": "",
-  "body": "  Find the values of for which the following function is continuous everywhere.    Values where may be discontinuous: .  At :      For continuity at , we need (I).  At :     For continuity at , we need (II).  Now solve .  (II) (I): .  Plug into (I): .    "
+  "body": "  Find the values of for which the following function is continuous everywhere.    The -values where may be discontinuous are (the transition points of the piecewise function).  At :      For continuity at , we need (Equation I).  At :     For continuity at , we need (Equation II).  To ensure continuity everywhere, it suffices to solve the system formed by (Equation I) and (Equation II): .  (Equation II) (Equation I) gives .  Plug this into (Equation I): .    "
 },
 {
   "id": "thm-2-5-ivt",
@@ -718,7 +718,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "5.11",
   "title": "",
-  "body": "  On which of the following intervals is the equation guaranteed to have a solution by the Intermediate Value Theorem?        We know that is continuous on .  For each interval , we need to check if is between and .  a) : , : 3 is not between 0 and ( ) so no solution guaranteed in .   b) : , : 3 is between and so a solution is guaranteed in .  We know there is a solution in .   "
+  "body": "  On which of the following intervals is the equation guaranteed to have a solution by the Intermediate Value Theorem?        We know that is continuous on .  So for each interval , we need to check if is between and .  a) : and . Since 3 is not between 0 and ( ), no solution is guaranteed in .   b) : and . Since 3 is between and , a solution is guaranteed in .  Therefore, we know there is a solution in .   "
 },
 {
   "id": "ws-2-5",
