@@ -898,7 +898,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 7: Derivatives and Tangent Lines (§3.1–3.2)",
-  "body": "  Lecture Notes :  Lecture Notes       Calculating the derivative of a function using its limit definition  Interpreting derivatives and differentiability graphically       Motivation  Calculate the instantaneous rate of change of a function at a point.      The graph of y = f(x) with the point (a, f(a)) marked. Dashed orange secant lines join (a, f(a)) to points of the graph further right, at z = a + h; as z moves towards a they approach the purple tangent line at (a, f(a)).     Slope of secant line:  average rate of change on .       Derivative at a point   The derivative of at is the number (instantaneous rate of change \/ slope of tangent line to at .)  We say that is differentiable at if exists.       Tangent line    The tangent line of at is the line passing through and having slope . It has equation       For , find and an equation of the tangent line to the graph of at .      Tangent line to at :  slope  point  equation: .   The parabola y = x^2 + 3x - 1 and its tangent line y = 5(x-1) + 3, touching at the point (1, 3).        Another way to write the definition of the derivative is     You try!   For , calculate and an equation of the tangent line to the graph of at .      Tangent line to at :  slope  point  equation: .      Derivative as a function   The function is called the derivative of .       Other notation for derivatives  a function.  the value of at : a number representing the slope of at .     Calculate .  Use the result to find an equation of the tangent line to at .     For the curve at :  Point: .  Slope: .   Equation: .       The graph of is given below.   Graph of y = f(x) for x from -1 to about 10.5: it starts at the filled point (-1, 2), rises to a peak at (1, 3), falls through (2, 0) to a low point at (3, -1), rises through (4, 0) to a level spot at (5, 1), keeps rising to a peak at (7, 3), falls through (9, 0) to a low point at (10, -1), then rises again.       Solve: , , .     The same graph, with short horizontal purple tangent segments at x = 1, 3, 5, 7 and 10; the rising parts of the curve are shaded green and the falling parts orange.          Which is largest \/ least? , , .          For , calculate and .      The graph of y = |x|, a V shape with a corner at the origin.    (slope of graph at ).       Right-hand derivative:  Left-hand derivative:  Since left and right derivative are , : we say that is not differentiable at .    Besides corners, other behaviors can prevent the existence of a derivative at a point.   Discontinuity:    A graph y = f(x) with a jump at x = a: the curve on the left ends at a filled point, and the curve on the right starts higher up at an open circle.      Differentiable implies continuous   If is differentiable at , then is continuous at .    So if is discontinuous at , then DNE.   Vertical tangent:     The graph of y = x^(1\/3), which becomes vertical at the origin, where the dashed purple line x = 0 is its tangent.    If the tangent at is vertical, it has no slope, so DNE. Example: at .     Cusp:     The graph of y = x^(2\/3), with a sharp point (cusp) at the origin where both sides become vertical.    Slope goes to on one side and on the other. Example: at .     Suppose the graph of is given below.   Graph of y = f(x) for x from about -5 to 4: a wave coming down from a peak near x = -4, crossing the x-axis at -3 and reaching a low point at (-2, -1), which is an open circle (a hole); it rises to a corner at (-1, 1), then a straight segment goes up to the filled point (3, 3). Just right of x = 3 a new branch comes up from far below and rises steeply.      Where is discontinuous?   Discontinuous at (hole) and (VA).     Where is not differentiable?   Not differentiable at (discontinuity) and (corner).     Calculate .   (slope at ).      For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes       Calculating the derivative of a function using its limit definition  Interpreting derivatives and differentiability graphically       Motivation  Calculate the instantaneous rate of change of a function at a point.      The graph of y = f(x) with the point (a, f(a)) marked. Dashed orange secant lines join (a, f(a)) to points of the graph further right, at z = a + h; as z moves towards a they approach the purple tangent line at (a, f(a)).     Slope of secant line: This quantity is the average rate of change on . The closer gets to 0, the closer the average rate of change gets to the instantaneous rate of change.       Derivative at a point   The derivative of at is the number This quantity represents the instantaneous rate of change \/ slope of tangent line to at .  We say that is differentiable at if exists.       Tangent line    The tangent line to at is the line passing through and having slope . It has equation       For , find and an equation of the tangent line to the graph of at .      The tangent line to at :  has slope ,  passes through the point .  An equation of the tangent line is . (Any equivalent form of the equation is accepted.)   The parabola y = x^2 + 3x - 1 and its tangent line y = 5(x-1) + 3, touching at the point (1, 3).        Another way to write the definition of the derivative is     You try!   For , calculate and an equation of the tangent line to the graph of at .    We have and  The tangent line to at :  has slope ,  passes through the point .  An equation of the tangent line is .      Derivative as a function   The function is called the derivative of .       Other notation for derivatives  The derivative of a function can be written with any of the following notation:  The value of the derivative of at can be written as: This is a number representing the slope of at .     Calculate . Use the result to find an equation of the tangent line to at .     For the curve at , the tangent line:  Passes through the point ,  Has slope .   An equation of the tangent line is .       The graph of is given below.   Graph of y = f(x) for x from -1 to about 10.5: it starts at the filled point (-1, 2), rises to a peak at (1, 3), falls through (2, 0) to a low point at (3, -1), rises through (4, 0) to a level spot at (5, 1), keeps rising to a peak at (7, 3), falls through (9, 0) to a low point at (10, -1), then rises again.       Solve: (i) , (ii) and (iii) .     The same graph, with short horizontal purple tangent segments at x = 1, 3, 5, 7 and 10; the rising parts of the curve are shaded green and the falling parts orange.          Order the following three numbers from least to largest: , and .          For , calculate and .      The graph of y = |x|, a V shape with a corner at the origin.    (slope of graph at ).    We have  Because has a different expression to the left and right of , we will calculate the one-sided limits (which are called the one-sided derivatives of ).  Right-hand derivative: .  Left-hand derivative: .  Since left and right derivative at are different, . We say that is not differentiable at .    Besides corners, other behaviors can prevent the existence of a derivative at a point.   Discontinuity:    A graph y = f(x) with a jump at x = a: the curve on the left ends at a filled point, and the curve on the right starts higher up at an open circle.      Differentiable implies continuous   If is differentiable at , then is continuous at .  Equivalently, if is discontinuous at , then DNE.     Vertical tangent:     The graph of y = x^(1\/3), which becomes vertical at the origin, where the dashed purple line x = 0 is its tangent.    If the tangent at is vertical, it has no slope, so DNE. Example: at .     Cusp:     The graph of y = x^(2\/3), with a sharp point (cusp) at the origin where both sides become vertical.    Slope goes to on one side and on the other. Example: at .     Suppose the graph of is given below.   Graph of y = f(x) for x from about -5 to 4: a wave coming down from a peak near x = -4, crossing the x-axis at -3 and reaching a low point at (-2, -1), which is an open circle (a hole); it rises to a corner at (-1, 1), then a straight segment goes up to the filled point (3, 3). Just right of x = 3 a new branch comes up from far below and rises steeply.      Where is discontinuous?   Discontinuous at (hole) and (VA).     Where is not differentiable?   Not differentiable at (discontinuity) and (corner).     Calculate .   (slope at ).      For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-3-1-2",
@@ -916,7 +916,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "7.1",
   "title": "Derivative at a point.",
-  "body": " Derivative at a point   The derivative of at is the number (instantaneous rate of change \/ slope of tangent line to at .)  We say that is differentiable at if exists.   "
+  "body": " Derivative at a point   The derivative of at is the number This quantity represents the instantaneous rate of change \/ slope of tangent line to at .  We say that is differentiable at if exists.   "
 },
 {
   "id": "def-3-1-2-tangent",
@@ -925,7 +925,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "7.2",
   "title": "Tangent line.",
-  "body": " Tangent line    The tangent line of at is the line passing through and having slope . It has equation   "
+  "body": " Tangent line    The tangent line to at is the line passing through and having slope . It has equation   "
 },
 {
   "id": "ex-3-1-2-1",
@@ -934,7 +934,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "7.3",
   "title": "",
-  "body": "  For , find and an equation of the tangent line to the graph of at .      Tangent line to at :  slope  point  equation: .   The parabola y = x^2 + 3x - 1 and its tangent line y = 5(x-1) + 3, touching at the point (1, 3).     "
+  "body": "  For , find and an equation of the tangent line to the graph of at .      The tangent line to at :  has slope ,  passes through the point .  An equation of the tangent line is . (Any equivalent form of the equation is accepted.)   The parabola y = x^2 + 3x - 1 and its tangent line y = 5(x-1) + 3, touching at the point (1, 3).     "
 },
 {
   "id": "rem-3-1-2-other-form",
@@ -952,7 +952,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "7.5",
   "title": "You try!",
-  "body": " You try!   For , calculate and an equation of the tangent line to the graph of at .      Tangent line to at :  slope  point  equation: .   "
+  "body": " You try!   For , calculate and an equation of the tangent line to the graph of at .    We have and  The tangent line to at :  has slope ,  passes through the point .  An equation of the tangent line is .   "
 },
 {
   "id": "def-3-1-2-derivative-function",
@@ -970,7 +970,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "7.7",
   "title": "",
-  "body": "  Calculate .  Use the result to find an equation of the tangent line to at .     For the curve at :  Point: .  Slope: .   Equation: .   "
+  "body": "  Calculate . Use the result to find an equation of the tangent line to at .     For the curve at , the tangent line:  Passes through the point ,  Has slope .   An equation of the tangent line is .   "
 },
 {
   "id": "ex-3-1-2-4",
@@ -979,7 +979,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "7.8",
   "title": "",
-  "body": "  The graph of is given below.   Graph of y = f(x) for x from -1 to about 10.5: it starts at the filled point (-1, 2), rises to a peak at (1, 3), falls through (2, 0) to a low point at (3, -1), rises through (4, 0) to a level spot at (5, 1), keeps rising to a peak at (7, 3), falls through (9, 0) to a low point at (10, -1), then rises again.       Solve: , , .     The same graph, with short horizontal purple tangent segments at x = 1, 3, 5, 7 and 10; the rising parts of the curve are shaded green and the falling parts orange.          Which is largest \/ least? , , .       "
+  "body": "  The graph of is given below.   Graph of y = f(x) for x from -1 to about 10.5: it starts at the filled point (-1, 2), rises to a peak at (1, 3), falls through (2, 0) to a low point at (3, -1), rises through (4, 0) to a level spot at (5, 1), keeps rising to a peak at (7, 3), falls through (9, 0) to a low point at (10, -1), then rises again.       Solve: (i) , (ii) and (iii) .     The same graph, with short horizontal purple tangent segments at x = 1, 3, 5, 7 and 10; the rising parts of the curve are shaded green and the falling parts orange.          Order the following three numbers from least to largest: , and .       "
 },
 {
   "id": "ex-3-1-2-5",
@@ -988,7 +988,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "7.9",
   "title": "",
-  "body": "  For , calculate and .      The graph of y = |x|, a V shape with a corner at the origin.    (slope of graph at ).       Right-hand derivative:  Left-hand derivative:  Since left and right derivative are , : we say that is not differentiable at .   "
+  "body": "  For , calculate and .      The graph of y = |x|, a V shape with a corner at the origin.    (slope of graph at ).    We have  Because has a different expression to the left and right of , we will calculate the one-sided limits (which are called the one-sided derivatives of ).  Right-hand derivative: .  Left-hand derivative: .  Since left and right derivative at are different, . We say that is not differentiable at .   "
 },
 {
   "id": "thm-3-1-2-differentiable-continuous",
@@ -997,7 +997,7 @@ var ptx_lunr_docs = [
   "type": "Theorem",
   "number": "7.10",
   "title": "Differentiable implies continuous.",
-  "body": " Differentiable implies continuous   If is differentiable at , then is continuous at .   "
+  "body": " Differentiable implies continuous   If is differentiable at , then is continuous at .  Equivalently, if is discontinuous at , then DNE.   "
 },
 {
   "id": "ex-3-1-2-6",
