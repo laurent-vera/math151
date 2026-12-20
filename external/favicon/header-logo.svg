@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="42" viewBox="2.5 5.5 25 21">
+  <!-- Math 151 web book: logo in the header bar, left of the title
+       (instructor, 2026-12-20). The tab icon (favicon.svg) without its
+       navy square: no background, so the bar shows through; parabola in
+       the title color (navy), tangent line and point coral as in the tab
+       icon. Linked by <brandlogo> in publication-math151.ptx.
+       On the web the theme (theme-salem-custom.scss, "Header logo")
+       hides this picture and paints the same shapes in the title color
+       of the current mode (light or dark); keep both drawings alike. -->
+  <path d="M6 7 Q16 33 26 7" fill="none" stroke="#264564" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="3.8" y1="14.17" x2="24.2" y2="24.79" stroke="#F0997B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="14" cy="19.48" r="2.6" fill="#F0997B"/>
+</svg>
