@@ -65,14 +65,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -407,12 +407,11 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para">The <em class="emphasis">average velocity</em> on <span class="process-math">\([t_1,t_2]\)</span> is</div>
 <div class="displaymath process-math" id="asm-3-4-average-velocity-3-3">
 \begin{align*}
-v_{\text{av}} \amp = \frac{\text{displacement}}{\text{travel time}}\\
-\amp = \frac{\Delta s}{\Delta t}=\frac{s(t_2)-s(t_1)}{t_2-t_1}
+\mathrm{av}_{[t_1,t_2]} \amp = \frac{\text{displacement}}{\text{travel time}}\\
+\amp = \frac{\Delta s}{\Delta t}=\frac{s(t_2)-s(t_1)}{t_2-t_1}.
 \end{align*}
 </div>
-<div class="para">
-<span class="process-math">\(\hookrightarrow\)</span> slope of secant line on the graph of the position.</div>
+<div class="para">This represents the slope of the secant line on the graph of the position function.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#asm-3-4-average-velocity-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Assemblage: Displacement and average velocity"><a tabindex="-1" href="#asm-3-4-average-velocity" title="Copy heading and permalink for Assemblage: Displacement and average velocity" aria-label="Copy heading and permalink for Assemblage: Displacement and average velocity">🔗</a></div>
@@ -425,11 +424,10 @@ v_{\text{av}} \amp = \frac{\text{displacement}}{\text{travel time}}\\
 <div class="displaymath process-math" id="def-3-4-velocity-2-1-2">
 \begin{align*}
 v(t) \amp = s'(t)=\frac{ds}{dt}\\
-\amp = \lim\limits_{h\to 0}\frac{s(t+h)-s(t)}{h}
+\amp = \lim\limits_{h\to 0}\frac{s(t+h)-s(t)}{h}.
 \end{align*}
 </div>
-<div class="para">
-<span class="process-math">\(\hookrightarrow\)</span> slope of tangent line on the graph of the position.</div>
+<div class="para">This represents the slope of the tangent line on the graph of the position function.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-3-4-velocity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Definition 10.1: Instantaneous velocity"><a tabindex="-1" href="#def-3-4-velocity" title="Copy heading and permalink for Definition 10.1: Instantaneous velocity" aria-label="Copy heading and permalink for Definition 10.1: Instantaneous velocity">🔗</a></div>
@@ -438,10 +436,9 @@ v(t) \amp = s'(t)=\frac{ds}{dt}\\
 </div>
 <div class="para" id="sec-3-4-10">On any interval where <span class="process-math">\(v(t)&lt;0\text{,}\)</span> the object moves <em class="emphasis">backward</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-3-4-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="sec-3-4-11">
-<span class="process-math">\(\hookrightarrow\)</span> the <em class="emphasis">sign</em> of the velocity indicates the <em class="emphasis">direction</em> of the movement.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-3-4-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-3-4-11">So the <em class="emphasis">sign</em> of the velocity indicates the <em class="emphasis">direction</em> of the movement.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-3-4-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="sec-3-4-12">The <em class="emphasis">speed</em> is <span class="process-math">\(|v(t)|\text{:}\)</span> it indicates how fast the object is moving, without specification on the direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-3-4-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-3-4-12">The <em class="emphasis">speed</em> is <span class="process-math">\(|v(t)|\text{:}\)</span> it measures how fast the object is moving, regardless of direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-3-4-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="definition definition-like" id="def-3-4-acceleration"><h2 class="heading">
 <span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Acceleration.</span>
@@ -469,15 +466,23 @@ a(t) \amp = v'(t)=s''(t)\\
 <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="generated/latex-image/fig-3-4-ex1.svg" role="img" class="contained" alt="Graph of v(t) in m/sec for t from 0 to 9 sec: a line from (0, 0) up to (2, 1), down to (3, 0), zero until t = 4, down to -2 at t = 5, constant -2 until t = 6, up through (7, 0) to 1 at t = 7.5, then constant 1 until the filled point (9, 1)."></div>
 </div>
 <article class="task exercise-like" id="ex-3-4-1-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
-<div class="para logical" id="ex-3-4-1-2-1">
-<div class="displaymath process-math" id="ex-3-4-1-2-1-1">
+<div class="para" id="ex-3-4-1-2-1-1">Find the time intervals on which the object moves forward, moves backward, and stands still.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-3-4-1-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-3-4-1-2-2-1">
+<div class="displaymath process-math" id="ex-3-4-1-2-2-1-1">
 \begin{align*}
 \amp \text{The object moves forward on } (0,3),\ (7,9) \amp \amp (v&gt;0)\\
 \amp \text{The object moves backward on } (4,7) \amp \amp (v&lt;0)\\
 \amp \text{The object stands still on } [3,4] \text{ and at } t=0,\ t=7 \amp \amp (v=0)
 \end{align*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 10.3.a.1"><a tabindex="-1" href="#ex-3-4-1-2-2" title="Copy heading and permalink for Solution 10.3.a.1" aria-label="Copy heading and permalink for Solution 10.3.a.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 10.3.a"><a tabindex="-1" href="#ex-3-4-1-2" title="Copy heading and permalink for Task 10.3.a" aria-label="Copy heading and permalink for Task 10.3.a">🔗</a></div>
 </article>
@@ -487,8 +492,7 @@ a(t) \amp = v'(t)=s''(t)\\
 <div class="solutions">
 <details id="ex-3-4-1-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="ex-3-4-1-3-2-1">
-<span class="process-math">\(\hookrightarrow\)</span> max. value of <span class="process-math">\(|v(t)|\)</span> is <span class="process-math">\(\boxed{2 \text{ m/sec}}\)</span> (on <span class="process-math">\([5,6]\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-3-4-1-3-2-1">The maximum value of <span class="process-math">\(|v(t)|\)</span> is <span class="process-math">\(\boxed{2 \text{ m/sec}}\)</span> (reached on the time interval <span class="process-math">\([5,6]\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 10.3.b.1"><a tabindex="-1" href="#ex-3-4-1-3-2" title="Copy heading and permalink for Solution 10.3.b.1" aria-label="Copy heading and permalink for Solution 10.3.b.1">🔗</a></div>
 </div></details>
@@ -528,7 +532,7 @@ a(t) \amp = v'(t)=s''(t)\\
 <div class="displaymath process-math" id="ex-3-4-2-3-2-1-1">
 \begin{align*}
 \Delta s \amp = s(3)-s(1)=\left(\frac{48}{3}+3\cdot 3+5\right)-\left(\frac{48}{1}+3+5\right)=\boxed{-26 \text{ ft}}\\
-v_{\text{av}} \amp = \frac{\Delta s}{\Delta t}=\boxed{-13 \text{ ft/min}}.
+\mathrm{av}_{[1,3]} \amp = \frac{\Delta s}{\Delta t}=\boxed{-13 \text{ ft/min}}.
 \end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -564,21 +568,25 @@ a(t) \amp = \frac{dv}{dt}=\boxed{\frac{96}{t^3}} \amp \amp \text{measured in } \
 <div class="solutions">
 <details id="ex-3-4-2-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="ex-3-4-2-5-2-1">The body changes direction when <span class="process-math">\(v(t)\)</span> changes sign.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="ex-3-4-2-5-2-1">
+<div class="para">The body changes direction when <span class="process-math">\(v(t)\)</span> changes sign. Note that:</div>
+<div class="displaymath process-math" id="ex-3-4-2-5-2-1-2">
+\begin{equation*}
+v(t)=0 \ \Rightarrow\ \dfrac{48}{t^2}=3 \ \Rightarrow\ t^2=16 \ \Rightarrow\ t=4 \quad (t\geq 1).
+\end{equation*}
 </div>
-<div class="para" id="ex-3-4-2-5-2-2">Note that: <span class="process-math">\(v(t)=0 \ \Rightarrow\ \dfrac{48}{t^2}=3 \ \Rightarrow\ t^2=16 \ \Rightarrow\ t=4 \quad (t\geq 1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
 <div class="sbsrow" style="margin-left:1.25%;margin-right:1.25%;grid-template-columns:46.1538461538462% 51.2820512820513%;column-gap:2.5%;">
 <div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/fig-3-4-ex2.svg" role="img" class="contained" alt='Sketch of y = v(t): an increasing curve crossing the t-axis at t = 4; below the axis (before t = 4) it is marked "moves backward", above it (after t = 4) "moves forward".'></div></div>
 <div class="sbspanel sbspanel--middle middle" style="">
-<div class="para" id="ex-3-4-2-5-2-3-2">For <span class="process-math">\(t&lt;4\text{,}\)</span> <span class="process-math">\(v(t)&lt;0\)</span> so the object moves backward. For <span class="process-math">\(t&gt;4\text{,}\)</span> <span class="process-math">\(v(t)&gt;0\)</span> so the object moves forward.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-3-4-2-5-2-2-2">When <span class="process-math">\(t&lt;4\text{,}\)</span> we have <span class="process-math">\(v(t)&lt;0\)</span> so the body moves backward. When <span class="process-math">\(t&gt;4\text{,}\)</span> we have <span class="process-math">\(v(t)&gt;0\)</span> so the body moves forward.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 </div>
 </div>
-<div class="para" id="ex-3-4-2-5-2-4">
-<span class="process-math">\(\Rightarrow\)</span> The object reverses direction at <span class="process-math">\(\boxed{t=4 \text{ min}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-3-4-2-5-2-3">Hence, the body reverses direction at <span class="process-math">\(\boxed{t=4 \text{ min}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-2-5-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 10.4.c.1"><a tabindex="-1" href="#ex-3-4-2-5-2" title="Copy heading and permalink for Solution 10.4.c.1" aria-label="Copy heading and permalink for Solution 10.4.c.1">🔗</a></div>
 </div></details>
@@ -602,8 +610,13 @@ a(t) \amp = \frac{dv}{dt}=\boxed{\frac{96}{t^3}} \amp \amp \text{measured in } \
 <div class="solutions">
 <details id="ex-3-4-3-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="ex-3-4-3-2-2-1">
-<span class="process-math">\(t=3\text{,}\)</span> <span class="process-math">\(t=5\text{,}\)</span> <span class="process-math">\(t=7\text{,}\)</span> <span class="process-math">\(t=10\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-3-4-3-2-2-1">The engine stops burning at <span class="process-math">\(\boxed{t=3 \text{ sec}}\text{,}\)</span> when the rocket stops picking up speed and starts decelerating (velocity changes from increasing to decreasing).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-3-4-3-2-2-2">The rocket starts falling at <span class="process-math">\(\boxed{t=5 \text{ sec}}\text{,}\)</span> when the velocity changes from positive to negative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-3-4-3-2-2-3">The parachute opens at <span class="process-math">\(\boxed{t=7 \text{ sec}}\text{,}\)</span> when the velocity of the rocket stops decreasing.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-3-4-3-2-2-4">The rocket hits the ground at <span class="process-math">\(\boxed{t=10 \text{ sec}}\text{,}\)</span> when the velocity jumps to 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-2-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 10.5.a.1"><a tabindex="-1" href="#ex-3-4-3-2-2" title="Copy heading and permalink for Solution 10.5.a.1" aria-label="Copy heading and permalink for Solution 10.5.a.1">🔗</a></div>
 </div></details>
@@ -611,7 +624,7 @@ a(t) \amp = \frac{dv}{dt}=\boxed{\frac{96}{t^3}} \amp \amp \text{measured in } \
 <div class="autopermalink" aria-hidden="true" data-description="Task 10.5.a"><a tabindex="-1" href="#ex-3-4-3-2" title="Copy heading and permalink for Task 10.5.a" aria-label="Copy heading and permalink for Task 10.5.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-3-4-3-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
-<div class="para" id="ex-3-4-3-3-1-1">What is the acceleration of the rocket at <span class="process-math">\(t=4\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-3-4-3-3-1-1">What is the acceleration of the rocket at <span class="process-math">\(t=4\text{?}\)</span> Give your answer with appropriate units.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-3-4-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-3-4-3-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>

@@ -1051,7 +1051,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 8: Differentiation Rules (§3.3, 3.5)",
-  "body": "  Lecture Notes :  Lecture Notes      Calculating derivatives using the derivatives of power functions, exponential functions, trigonometric functions, and the Sum, Constant Multiple, Product and Quotient Rules  Calculating higher order derivatives        Basic derivatives       Rules to combine   Sum Rule:  Constant Multiple Rule:  Product Rule:  Quotient Rule:     Using Power Rule:  , , , etc.   .  .   Using Exponential Rule:  , .  .       Exponentials and powers  Do not confuse exponentials and powers.      Use the derivatives of , and the Quotient Rule to show that             Particular case of Quotient Rule for :      Similarly, we can show that:   Derivatives of and         Calculate the following derivatives.            , ; , .                       Suppose and .    For , calculate .       For , calculate .          Find the points on the graph of where the tangent line is perpendicular to .    The tangent line is perpendicular to when its slope is (negative reciprocal of original slope).  So we need to solve .  Quotient Rule:  So we get  .   On a grid: the graph of y = g(x), a hyperbola with vertical asymptote x = -1 and horizontal asymptote y = 3; the blue line y = 2x - 1; and two parallel lines of slope -1\/2, tangent to the graph at (1, 4) (green) and at (-3, 2) (purple), both perpendicular to the blue line.        We can differentiate functions more than once to calculate higher order derivatives .    For example:     Find the derivatives of all orders of .         Find .    Observe that The successive derivatives repeat in cycles of 4.   For the – derivatives, we will have the same cycle:  So .       Complement: proof of rules.    Power Rule      and So          Derivatives of sine and cosine       Addition formula: .  Addition formula: .     Graphical interpretation:    The graphs of y = sin(x) (red) and y = cos(x) (blue) for x from about -7 to 7. Orange tangent arrows: a horizontal one at the top of the cosine graph at x = 0 and a slanted one (slope 1) on the sine graph at the origin.    The slope of the graph of is given by .      Sum Rule           Product Rule            Quotient Rule       Then     For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Calculating derivatives using the derivatives of power functions, exponential functions, trigonometric functions, and the Sum, Constant Multiple, Product and Quotient Rules  Calculating higher order derivatives        Basic derivatives       Rules to combine   Sum Rule:  Constant Multiple Rule:  Product Rule:  Quotient Rule:     Calculate the following derivatives.     Using the Power Rule:        Using the Exponential Rule:          Exponentials and powers  Do not confuse exponential and power functions.      Use the derivatives of , and the Quotient Rule to show that                Particular case of the Quotient Rule for :      Similarly, we can show that:   Derivatives of and         Calculate the following derivatives.            After pulling out the constant multiple, we will use the Product Rule with , ; , .                If , we have . Then we get       Suppose and .    For , calculate .   First use the Product Rule, then plug into the result.     For , calculate .   Similarly, we first use the Quotient Rule, then plug into the result.        Find the points on the graph of where the tangent line is perpendicular to .    The tangent line is perpendicular to when its slope is (negative reciprocal of the original slope). So we need to solve the equation  Using the Quotient Rule, we have:  So we get  The -values are We have obtained the two points .   On a grid: the graph of y = g(x), a hyperbola with vertical asymptote x = -1 and horizontal asymptote y = 3; the blue line y = 2x - 1; and two parallel lines of slope -1\/2, tangent to the graph at (1, 4) (green) and at (-3, 2) (purple), both perpendicular to the blue line.         We can differentiate functions more than once to calculate higher order derivatives .    As an example, calculate .      Find the derivatives of all orders of .         Find .    Observe that The successive derivatives repeat in cycles of 4.   For the – derivatives, we will have the same cycle:  So .       Complement: proof of rules.    Power Rule      We prove the rule for positive integer values of only. We have and So          Derivatives of sine and cosine       Recall the addition formula: .  Likewise, we have the addition formula: .     Graphical interpretation:    The graphs of y = sin(x) (red) and y = cos(x) (blue) for x from about -7 to 7. Orange tangent arrows: a horizontal one at the top of the cosine graph at x = 0 and a slanted one (slope 1) on the sine graph at the origin.    The slope of the graph of is given by .      Sum Rule           Product Rule            Quotient Rule       Then     For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-3-3-5",
@@ -1069,7 +1069,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.1",
   "title": "",
-  "body": " Using Power Rule:  , , , etc.   .  .   Using Exponential Rule:  , .  .   "
+  "body": "  Calculate the following derivatives.     Using the Power Rule:        Using the Exponential Rule:      "
 },
 {
   "id": "warn-3-3-5-exp-power",
@@ -1078,7 +1078,7 @@ var ptx_lunr_docs = [
   "type": "Warning",
   "number": "8.2",
   "title": "Exponentials and powers.",
-  "body": " Exponentials and powers  Do not confuse exponentials and powers.   "
+  "body": " Exponentials and powers  Do not confuse exponential and power functions.   "
 },
 {
   "id": "ex-3-3-5-2",
@@ -1087,7 +1087,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.3",
   "title": "",
-  "body": "  Use the derivatives of , and the Quotient Rule to show that          "
+  "body": "  Use the derivatives of , and the Quotient Rule to show that             "
 },
 {
   "id": "rem-3-3-5-reciprocal",
@@ -1096,7 +1096,7 @@ var ptx_lunr_docs = [
   "type": "Remark",
   "number": "8.4",
   "title": "",
-  "body": " Particular case of Quotient Rule for :  "
+  "body": " Particular case of the Quotient Rule for :  "
 },
 {
   "id": "ex-3-3-5-3",
@@ -1105,7 +1105,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.5",
   "title": "",
-  "body": "  Calculate the following derivatives.            , ; , .                    "
+  "body": "  Calculate the following derivatives.            After pulling out the constant multiple, we will use the Product Rule with , ; , .                If , we have . Then we get    "
 },
 {
   "id": "ex-3-3-5-4",
@@ -1114,7 +1114,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.6",
   "title": "",
-  "body": "  Suppose and .    For , calculate .       For , calculate .      "
+  "body": "  Suppose and .    For , calculate .   First use the Product Rule, then plug into the result.     For , calculate .   Similarly, we first use the Quotient Rule, then plug into the result.    "
 },
 {
   "id": "ex-3-3-5-5",
@@ -1123,7 +1123,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.7",
   "title": "",
-  "body": "  Find the points on the graph of where the tangent line is perpendicular to .    The tangent line is perpendicular to when its slope is (negative reciprocal of original slope).  So we need to solve .  Quotient Rule:  So we get  .   On a grid: the graph of y = g(x), a hyperbola with vertical asymptote x = -1 and horizontal asymptote y = 3; the blue line y = 2x - 1; and two parallel lines of slope -1\/2, tangent to the graph at (1, 4) (green) and at (-3, 2) (purple), both perpendicular to the blue line.     "
+  "body": "  Find the points on the graph of where the tangent line is perpendicular to .    The tangent line is perpendicular to when its slope is (negative reciprocal of the original slope). So we need to solve the equation  Using the Quotient Rule, we have:  So we get  The -values are We have obtained the two points .   On a grid: the graph of y = g(x), a hyperbola with vertical asymptote x = -1 and horizontal asymptote y = 3; the blue line y = 2x - 1; and two parallel lines of slope -1\/2, tangent to the graph at (1, 4) (green) and at (-3, 2) (purple), both perpendicular to the blue line.     "
 },
 {
   "id": "ex-3-3-5-6",
@@ -1132,7 +1132,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "8.8",
   "title": "",
-  "body": " We can differentiate functions more than once to calculate higher order derivatives .    For example:  "
+  "body": "  We can differentiate functions more than once to calculate higher order derivatives .    As an example, calculate .   "
 },
 {
   "id": "ex-3-3-5-7",
@@ -1159,7 +1159,7 @@ var ptx_lunr_docs = [
   "type": "Theorem",
   "number": "8.11",
   "title": "Power Rule.",
-  "body": " Power Rule      and So   "
+  "body": " Power Rule      We prove the rule for positive integer values of only. We have and So   "
 },
 {
   "id": "thm-3-3-5-sin-cos",
@@ -1168,7 +1168,7 @@ var ptx_lunr_docs = [
   "type": "Theorem",
   "number": "8.12",
   "title": "Derivatives of sine and cosine.",
-  "body": " Derivatives of sine and cosine       Addition formula: .  Addition formula: .   "
+  "body": " Derivatives of sine and cosine       Recall the addition formula: .  Likewise, we have the addition formula: .   "
 },
 {
   "id": "thm-3-3-5-sum",
@@ -1789,7 +1789,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Lecture Notes 10: Rates of Change (§3.4)",
-  "body": "  Lecture Notes :  Lecture Notes      Calculating velocity and acceleration using derivatives  Solving 1-dimensional motion problems using derivatives       A horizontal axis with the origin 0 and an object (a red dot) further right; a brace from 0 to the object is labelled s(t).    Suppose that we track the position of an object moving on an axis.      Displacement and average velocity  The displacement on is .  The average velocity on is  slope of secant line on the graph of the position.    The graph of y = s(t) with the points at t1 and t2 marked and joined by a yellow secant line; dashed lines show s(t1) and s(t2) on the vertical axis, with Delta s between them, and Delta t between t1 and t2 on the t-axis.       Instantaneous velocity   The instantaneous velocity is  slope of tangent line on the graph of the position.     The graph of y = s(t) with the point (t, s(t)) marked and the purple tangent line there.    On any interval where , the object moves forward .  On any interval where , the object moves backward .  the sign of the velocity indicates the direction of the movement.   The speed is : it indicates how fast the object is moving, without specification on the direction.    Acceleration   The rate at which the velocity changes is called the acceleration :  It measures how quickly the object picks up or loses velocity.      The velocity of an object moving on an axis is graphed below.   Graph of v(t) in m\/sec for t from 0 to 9 sec: a line from (0, 0) up to (2, 1), down to (3, 0), zero until t = 4, down to -2 at t = 5, constant -2 until t = 6, up through (7, 0) to 1 at t = 7.5, then constant 1 until the filled point (9, 1).           What is the maximum speed of the object?   max. value of is (on ).     Calculate the acceleration at and .    The acceleration is the slope of the velocity. So and .      You try!   Suppose the position of a body moving on an axis is given by for .  Units: measured in ft, in min.    Find the displacement and average velocity on .        Find the velocity and acceleration. What units are they measured in?       Does the body ever change direction?   The body changes direction when changes sign.  Note that: .     Sketch of y = v(t): an increasing curve crossing the t-axis at t = 4; below the axis (before t = 4) it is marked \"moves backward\", above it (after t = 4) \"moves forward\".    For , so the object moves backward. For , so the object moves forward.   The object reverses direction at .       A rocket is launched in the air, propelled by an engine burning. After the engine stops burning, the rocket keeps climbing then starts falling. Finally, a parachute opens to slow the rocket's fall toward the ground.  The graph below shows the velocity of the rocket in m\/sec.   Graph of v(t) in m\/sec for t from 0 to 10 sec: a curve rising from 0 ever more steeply to 400 at t = 3; a straight line down through (5, 0) to -400 at t = 7; a curve rising quickly from -400 and levelling off near -100, ending at an open circle at (10, -100); after t = 10 the velocity is 0 (an open circle at (10, 0) and a line along the t-axis).       When does the engine stop burning? When does the rocket start falling? When does the parachute open? When does the rocket hit the ground?   , , , .     What is the acceleration of the rocket at ?       Sketch the graph of the acceleration.    Sketch of a(t) in m\/sec^2: a line rising from (0, 0) to an open circle at t = 3; a constant negative value between open circles at t = 3 and t = 7; from an open circle high up at t = 7 a curve decreasing to an open circle at (10, 0); then 0 after t = 10.        You try!   This figure shows the graph of position, velocity and acceleration. Which is which?   Three numbered curves for t from 0 to 5. Curve 2 (orange) starts at 2, peaks at t = 1, falls to a low point at t = 3 and rises to its end at t = 5. Curve 3 (green) starts at 1, crosses zero at t = 1, has a low point at t = 2, crosses zero at t = 3 and keeps rising. Curve 1 (red) starts at -1, dips, crosses zero at t = 2, peaks near t = 3 and slowly decreases.       Position : (2), Velocity : (3), Acceleration : (1).     For practice problems on this topic, head to the Worksheet .  "
+  "body": "  Lecture Notes :  Lecture Notes      Calculating velocity and acceleration using derivatives  Solving 1-dimensional motion problems using derivatives       A horizontal axis with the origin 0 and an object (a red dot) further right; a brace from 0 to the object is labelled s(t).    Suppose that we track the position of an object moving on an axis.      Displacement and average velocity  The displacement on is .  The average velocity on is This represents the slope of the secant line on the graph of the position function.    The graph of y = s(t) with the points at t1 and t2 marked and joined by a yellow secant line; dashed lines show s(t1) and s(t2) on the vertical axis, with Delta s between them, and Delta t between t1 and t2 on the t-axis.       Instantaneous velocity   The instantaneous velocity is This represents the slope of the tangent line on the graph of the position function.     The graph of y = s(t) with the point (t, s(t)) marked and the purple tangent line there.    On any interval where , the object moves forward .  On any interval where , the object moves backward .  So the sign of the velocity indicates the direction of the movement.   The speed is : it measures how fast the object is moving, regardless of direction.    Acceleration   The rate at which the velocity changes is called the acceleration :  It measures how quickly the object picks up or loses velocity.      The velocity of an object moving on an axis is graphed below.   Graph of v(t) in m\/sec for t from 0 to 9 sec: a line from (0, 0) up to (2, 1), down to (3, 0), zero until t = 4, down to -2 at t = 5, constant -2 until t = 6, up through (7, 0) to 1 at t = 7.5, then constant 1 until the filled point (9, 1).       Find the time intervals on which the object moves forward, moves backward, and stands still.        What is the maximum speed of the object?   The maximum value of is (reached on the time interval ).     Calculate the acceleration at and .    The acceleration is the slope of the velocity. So and .      You try!   Suppose the position of a body moving on an axis is given by for .  Units: measured in ft, in min.    Find the displacement and average velocity on .        Find the velocity and acceleration. What units are they measured in?       Does the body ever change direction?   The body changes direction when changes sign. Note that:     Sketch of y = v(t): an increasing curve crossing the t-axis at t = 4; below the axis (before t = 4) it is marked \"moves backward\", above it (after t = 4) \"moves forward\".    When , we have so the body moves backward. When , we have so the body moves forward.   Hence, the body reverses direction at .       A rocket is launched in the air, propelled by an engine burning. After the engine stops burning, the rocket keeps climbing then starts falling. Finally, a parachute opens to slow the rocket's fall toward the ground.  The graph below shows the velocity of the rocket in m\/sec.   Graph of v(t) in m\/sec for t from 0 to 10 sec: a curve rising from 0 ever more steeply to 400 at t = 3; a straight line down through (5, 0) to -400 at t = 7; a curve rising quickly from -400 and levelling off near -100, ending at an open circle at (10, -100); after t = 10 the velocity is 0 (an open circle at (10, 0) and a line along the t-axis).       When does the engine stop burning? When does the rocket start falling? When does the parachute open? When does the rocket hit the ground?   The engine stops burning at , when the rocket stops picking up speed and starts decelerating (velocity changes from increasing to decreasing).  The rocket starts falling at , when the velocity changes from positive to negative.  The parachute opens at , when the velocity of the rocket stops decreasing.  The rocket hits the ground at , when the velocity jumps to 0.     What is the acceleration of the rocket at ? Give your answer with appropriate units.       Sketch the graph of the acceleration.    Sketch of a(t) in m\/sec^2: a line rising from (0, 0) to an open circle at t = 3; a constant negative value between open circles at t = 3 and t = 7; from an open circle high up at t = 7 a curve decreasing to an open circle at (10, 0); then 0 after t = 10.        You try!   This figure shows the graph of position, velocity and acceleration. Which is which?   Three numbered curves for t from 0 to 5. Curve 2 (orange) starts at 2, peaks at t = 1, falls to a low point at t = 3 and rises to its end at t = 5. Curve 3 (green) starts at 1, crosses zero at t = 1, has a low point at t = 2, crosses zero at t = 3 and keeps rising. Curve 1 (red) starts at -1, dips, crosses zero at t = 2, peaks near t = 3 and slowly decreases.       Position : (2), Velocity : (3), Acceleration : (1).     For practice problems on this topic, head to the Worksheet .  "
 },
 {
   "id": "obj-3-4",
@@ -1807,7 +1807,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "10.1",
   "title": "Instantaneous velocity.",
-  "body": " Instantaneous velocity   The instantaneous velocity is  slope of tangent line on the graph of the position.   "
+  "body": " Instantaneous velocity   The instantaneous velocity is This represents the slope of the tangent line on the graph of the position function.   "
 },
 {
   "id": "def-3-4-acceleration",
@@ -1825,7 +1825,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "10.3",
   "title": "",
-  "body": "  The velocity of an object moving on an axis is graphed below.   Graph of v(t) in m\/sec for t from 0 to 9 sec: a line from (0, 0) up to (2, 1), down to (3, 0), zero until t = 4, down to -2 at t = 5, constant -2 until t = 6, up through (7, 0) to 1 at t = 7.5, then constant 1 until the filled point (9, 1).           What is the maximum speed of the object?   max. value of is (on ).     Calculate the acceleration at and .    The acceleration is the slope of the velocity. So and .    "
+  "body": "  The velocity of an object moving on an axis is graphed below.   Graph of v(t) in m\/sec for t from 0 to 9 sec: a line from (0, 0) up to (2, 1), down to (3, 0), zero until t = 4, down to -2 at t = 5, constant -2 until t = 6, up through (7, 0) to 1 at t = 7.5, then constant 1 until the filled point (9, 1).       Find the time intervals on which the object moves forward, moves backward, and stands still.        What is the maximum speed of the object?   The maximum value of is (reached on the time interval ).     Calculate the acceleration at and .    The acceleration is the slope of the velocity. So and .    "
 },
 {
   "id": "ex-3-4-2",
@@ -1834,7 +1834,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "10.4",
   "title": "You try!",
-  "body": " You try!   Suppose the position of a body moving on an axis is given by for .  Units: measured in ft, in min.    Find the displacement and average velocity on .        Find the velocity and acceleration. What units are they measured in?       Does the body ever change direction?   The body changes direction when changes sign.  Note that: .     Sketch of y = v(t): an increasing curve crossing the t-axis at t = 4; below the axis (before t = 4) it is marked \"moves backward\", above it (after t = 4) \"moves forward\".    For , so the object moves backward. For , so the object moves forward.   The object reverses direction at .    "
+  "body": " You try!   Suppose the position of a body moving on an axis is given by for .  Units: measured in ft, in min.    Find the displacement and average velocity on .        Find the velocity and acceleration. What units are they measured in?       Does the body ever change direction?   The body changes direction when changes sign. Note that:     Sketch of y = v(t): an increasing curve crossing the t-axis at t = 4; below the axis (before t = 4) it is marked \"moves backward\", above it (after t = 4) \"moves forward\".    When , we have so the body moves backward. When , we have so the body moves forward.   Hence, the body reverses direction at .    "
 },
 {
   "id": "ex-3-4-3",
@@ -1843,7 +1843,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "10.5",
   "title": "",
-  "body": "  A rocket is launched in the air, propelled by an engine burning. After the engine stops burning, the rocket keeps climbing then starts falling. Finally, a parachute opens to slow the rocket's fall toward the ground.  The graph below shows the velocity of the rocket in m\/sec.   Graph of v(t) in m\/sec for t from 0 to 10 sec: a curve rising from 0 ever more steeply to 400 at t = 3; a straight line down through (5, 0) to -400 at t = 7; a curve rising quickly from -400 and levelling off near -100, ending at an open circle at (10, -100); after t = 10 the velocity is 0 (an open circle at (10, 0) and a line along the t-axis).       When does the engine stop burning? When does the rocket start falling? When does the parachute open? When does the rocket hit the ground?   , , , .     What is the acceleration of the rocket at ?       Sketch the graph of the acceleration.    Sketch of a(t) in m\/sec^2: a line rising from (0, 0) to an open circle at t = 3; a constant negative value between open circles at t = 3 and t = 7; from an open circle high up at t = 7 a curve decreasing to an open circle at (10, 0); then 0 after t = 10.      "
+  "body": "  A rocket is launched in the air, propelled by an engine burning. After the engine stops burning, the rocket keeps climbing then starts falling. Finally, a parachute opens to slow the rocket's fall toward the ground.  The graph below shows the velocity of the rocket in m\/sec.   Graph of v(t) in m\/sec for t from 0 to 10 sec: a curve rising from 0 ever more steeply to 400 at t = 3; a straight line down through (5, 0) to -400 at t = 7; a curve rising quickly from -400 and levelling off near -100, ending at an open circle at (10, -100); after t = 10 the velocity is 0 (an open circle at (10, 0) and a line along the t-axis).       When does the engine stop burning? When does the rocket start falling? When does the parachute open? When does the rocket hit the ground?   The engine stops burning at , when the rocket stops picking up speed and starts decelerating (velocity changes from increasing to decreasing).  The rocket starts falling at , when the velocity changes from positive to negative.  The parachute opens at , when the velocity of the rocket stops decreasing.  The rocket hits the ground at , when the velocity jumps to 0.     What is the acceleration of the rocket at ? Give your answer with appropriate units.       Sketch the graph of the acceleration.    Sketch of a(t) in m\/sec^2: a line rising from (0, 0) to an open circle at t = 3; a constant negative value between open circles at t = 3 and t = 7; from an open circle high up at t = 7 a curve decreasing to an open circle at (10, 0); then 0 after t = 10.      "
 },
 {
   "id": "ex-3-4-4",
